@@ -1,0 +1,671 @@
+finishing_position,horse_number,horse_name,horse_id,jockey,trainer,actual_weight,declared_horse_weight,draw,length_behind_winner,running_position_1,running_position_2,running_position_3,running_position_4,finish_time,win_odds,running_position_5,running_position_6,race_id,posicion_num,pos_parcial_media,cambio_tramo1_a_final,tipo_trayectoria,es_ganador,es_top3,prob_implicita,retorno_plano,tipo_caso_especial
+WV-A,12.0,SHANTARAAM,N410,O Doleuze,R Gibson,120.0,1147.0,,,,,,,,,,,2014-001,,,,0,,,,,1
+WV,5.0,MULTIEXPRESS,P029,K C Ng,A S Cruz,119.0,,,,,,,,,,,,2014-008,,,,0,,,,,1
+WV,4.0,SCIMITAR,S161,K C Leung,R Gibson,121.0,,,,,,,,,,,,2014-018,,,,0,,,,,1
+WV-A,9.0,JADE PIPPO,P052,D Whyte,Y S Tsui,118.0,1062.0,,,,,,,,,,,2014-021,,,,0,,,,,1
+WV-A,11.0,WINNING NINE,P393,C K Tong,T P Yung,114.0,1149.0,,,,,,,,,,,2014-021,,,,0,,,,,1
+WV,5.0,LOADS OF JOY,L088,A Suborics,K W Lui,124.0,1268.0,,,,,,,,,,,2014-033,,,,0,,,,,1
+WV,11.0,GLOBAL FAME,M335,W M Lai,R Gibson,115.0,1143.0,,,,,,,,,,,2014-034,,,,0,,,,,1
+WV,6.0,SHARP HUNTER,P097,D Whyte,K W Lui,124.0,,,,,,,,,,,,2014-036,,,,0,,,,,1
+WV,13.0,CHANS DELIGHT,P420,H W Lai,P F Yiu,115.0,1076.0,,,,,,,,,,,2014-037,,,,0,,,,,1
+WV,,RED ADVENTURE,N158,D Whyte,A Lee,126.0,1100.0,,,,,,,,,,,2014-040,,,,0,,,,,1
+WV,4.0,DASHING FELLOW,S284,C Reith,J Moore,127.0,,,,,,,,,,,,2014-048,,,,0,,,,,1
+WV-A,8.0,FOREVER AHEAD,N433,Z Purton,W Y So,120.0,1054.0,,,,,,,,,,,2014-048,,,,0,,,,,1
+WX,9.0,TAI PO FORTUNE,P081,Z Purton,T P Yung,127.0,1079.0,,,,,,,,,,,2014-050,,,,0,,,,,1
+PU,10.0,FOODIE,S434,K C Leung,C S Shum,121.0,1094.0,14.0,,10.0,14.0,14.0,,,99.0,,,2014-055,,12.666666666666666,,0,,,0.010101010101010102,,2
+WX,3.0,FLYING UNICORN,M087,H W Lai,A T Millard,128.0,,,,,,,,,,,,2014-066,,,,0,,,,,1
+WV,3.0,COOL PAL,S035,A Suborics,L Ho,132.0,1203.0,,,,,,,,,,,2014-058,,,,0,,,,,1
+WX,6.0,NO TIES,N271,K Teetan,P O'Sullivan,127.0,1129.0,,,,,,,,,,,2014-067,,,,0,,,,,1
+WV,,REAL CHAMPION,M414,W M Lai,C W Chang,117.0,1242.0,,,,,,,,,,,2014-072,,,,0,,,,,1
+WV,,FORMULA WON,P183,C Y Ho,C Fownes,120.0,,,,,,,,,,,,2014-084,,,,0,,,,,1
+WV,,SOLAR SPIRIT,N216,T H So,L Ho,120.0,1108.0,,,,,,,,,,,2014-077,,,,0,,,,,1
+WV,,WILD BOY,S028,Y T Cheng,T P Yung,133.0,,,,,,,,,,,,2014-077,,,,0,,,,,1
+WV,,LUCKY SCEPTER,N174,C Y Lui,P F Yiu,123.0,,,,,,,,,,,,2014-078,,,,0,,,,,1
+WV,,FASHION MAESTRO,S297,M L Yeung,A Lee,118.0,,,,,,,,,,,,2014-083,,,,0,,,,,1
+PU,5.0,MASTER SOMMELIER,P253,N Rawiller,J Size,124.0,1130.0,9.0,,4.0,4.0,14.0,,,27.0,,,2014-083,,7.333333333333333,,0,,,0.037037037037037035,,2
+WV,,ROBUST MOMENTUM,P422,O Doleuze,C Fownes,124.0,1207.0,,,,,,,,,,,2014-095,,,,0,,,,,1
+WV,11.0,DANEWIN EXPRESS,S234,M Chadwick,A S Cruz,116.0,,,,,,,,,,,,2014-100,,,,0,,,,,1
+WX,,WHISTLE BLOWER,P308,Z Purton,P O'Sullivan,122.0,,,,,,,,,,,,2014-105,,,,0,,,,,1
+WV,,BEAR RAPPER,S337,B Prebble,D E Ferraris,122.0,1180.0,,,,,,,,,,,2014-111,,,,0,,,,,1
+UR,8.0,DIAMOND ANGEL,M212,W M Lai,K L Man,124.0,1085.0,9.0,,,,,,,92.0,,,2014-113,,,,0,,,0.010869565217391304,,2
+WV,2.0,LITTLE MEN,N441,B Prebble,W Y So,132.0,,,,,,,,,,,,2014-114,,,,0,,,,,1
+WV,2.0,SOUL ACHIEVER,S133,J Moreira,A T Millard,130.0,1134.0,,,,,,,,,,,2014-115,,,,0,,,,,1
+WV-A,9.0,TONES,S383,A Suborics,P F Yiu,125.0,1192.0,,,,,,,,,,,2014-115,,,,0,,,,,1
+WV,,HELENE SPIRIT,M310,A Suborics,C Fownes,127.0,,,,,,,,,,,,2014-119,,,,0,,,,,1
+FE,7.0,COMEBACK KID,S045,A Suborics,J Size,128.0,1298.0,8.0,,9.0,9.0,,,,63.0,,,2014-139,,9.0,,0,,,0.015873015873015872,,2
+WV,,CHIN CHUN,S445,K Teetan,J Size,127.0,,,,,,,,,,,,2014-132,,,,0,,,,,1
+WV,7.0,SPICY SIAM,N090,B Prebble,W Y So,123.0,,,,,,,,,,,,2014-135,,,,0,,,,,1
+WV,,CALIFORNIA ROCK,S233,M Chadwick,A S Cruz,129.0,,,,,,,,,,,,2014-140,,,,0,,,,,1
+WV,,SEA SMOKE,P432,C Y Lui,C S Shum,123.0,1195.0,,,,,,,,,,,2014-140,,,,0,,,,,1
+WV,,JOLLY VICTOR,N140,K Teetan,A T Millard,125.0,1001.0,,,,,,,,,,,2014-149,,,,0,,,,,1
+WV,,HEAVENISARACEHORSE,P398,K C Leung,A Schutz,129.0,,,,,,,,,,,,2014-144,,,,0,,,,,1
+PU,12.0,OYSTER,L146,W M Lai,C W Chang,115.0,1089.0,9.0,,5.0,6.0,,,,14.0,,,2014-153,,5.5,,0,,,0.07142857142857142,,2
+WV,,BOY OH BOY,P166,K C Ng,C W Chang,128.0,1084.0,,,,,,,,,,,2014-167,,,,0,,,,,1
+WV,,TRAVEL MASTER,P163,B Prebble,W Y So,130.0,1128.0,,,,,,,,,,,2014-159,,,,0,,,,,1
+WV,,LUCKY PROFIT,S335,M Chadwick,C S Shum,125.0,1089.0,,,,,,,,,,,2014-160,,,,0,,,,,1
+WV,,ELEGANT FRAMES,N240,---,T K Ng,118.0,1186.0,,,,,,,,,,,2014-161,,,,0,,,,,1
+WV-A,9.0,HOXO,P131,K Teetan,A T Millard,126.0,1087.0,,,,,,,,,,,2014-171,,,,0,,,,,1
+WV,,FANTASTIC KAKA,P363,D Whyte,L Ho,129.0,,,,,,,,,,,,2014-173,,,,0,,,,,1
+WV-A,9.0,ONE MORE WORLD,S430,J Moreira,J Moore,122.0,1190.0,,,,,,,,,,,2014-177,,,,0,,,,,1
+WV-A,4.0,BRIGHT STAR,N387,A Suborics,T P Yung,128.0,1032.0,,,,,,,,,,,2014-178,,,,0,,,,,1
+WV,,FARM PERFECT,S361,H W Lai,K L Man,113.0,1186.0,,,,,,,,,,,2014-179,,,,0,,,,,1
+WV-A,3.0,SKY FAR,N408,D Whyte,S Woods,131.0,1043.0,,,,,,,,,,,2014-189,,,,0,,,,,1
+WV-A,5.0,GOODHEART SUCCESS,S162,M L Yeung,C S Shum,125.0,1087.0,,,,,,,,,,,2014-192,,,,0,,,,,1
+WV,8.0,CLEVER BEAVER,S352,M Chadwick,A S Cruz,121.0,1075.0,,,,,,,,,,,2014-192,,,,0,,,,,1
+WV,,JETSO DELIGHT,S025,A Suborics,C Fownes,123.0,,,,,,,,,,,,2014-198,,,,0,,,,,1
+WV,,MASSIVE MOVE,T073,U Rispoli,R Gibson,125.0,1122.0,,,,,,,,,,,2014-198,,,,0,,,,,1
+WV,10.0,SOLAR SPIRIT,N216,K C Ng,L Ho,117.0,1141.0,,,,,,,,,,,2014-198,,,,0,,,,,1
+WV,,JOLLY SPRING,P395,M Demuro,D E Ferraris,130.0,1133.0,,,,,,,,,,,2014-208,,,,0,,,,,1
+WV-A,11.0,WINNING NINE,P393,C K Tong,T P Yung,115.0,1190.0,,,,,,,,,,,2014-208,,,,0,,,,,1
+WV,,BO DUKE,S378,C Y Ho,P F Yiu,117.0,1045.0,,,,,,,,,,,2014-223,,,,0,,,,,1
+WV,,DARK SECRET,M213,C Reith,D E Ferraris,122.0,,,,,,,,,,,,2014-216,,,,0,,,,,1
+WV,,PANTHER RUN,L140,I Ortiz Jr,K W Lui,124.0,1053.0,,,,,,,,,,,2014-227,,,,0,,,,,1
+WV,,NEW DEERFIELD,N005,U Rispoli,D Cruz,131.0,1018.0,,,,,,,,,,,2014-232,,,,0,,,,,1
+WV,11.0,WAYFOONG EXPRESS,P262,Z Purton,R Gibson,126.0,,,,,,,,,,,,2014-236,,,,0,,,,,1
+WV,5.0,AMBITIOUS DRAGON,K399,R Moore,A T Millard,126.0,1208.0,,,,,,,,,,,2014-239,,,,0,,,,,1
+WV,,BLISS CARTEL,S202,A Atzeni,C S Shum,130.0,1069.0,,,,,,,,,,,2014-243,,,,0,,,,,1
+WV,,SUM WIN DRAGON,S148,M L Yeung,A Lee,123.0,,,,,,,,,,,,2014-251,,,,0,,,,,1
+WV,,HOUSE OF LUCK,S127,C K Tong,K W Lui,113.0,,,,,,,,,,,,2014-253,,,,0,,,,,1
+TNP,5.0,MODERN TSAR,S167,W M Lai,W Y So,125.0,1095.0,4.0,,,,,,,87.0,,,2014-256,,,,0,,,0.011494252873563218,,2
+WV,,LUGER,P255,D Whyte,J Size,133.0,,,,,,,,,,,,2014-271,,,,0,,,,,1
+WV,,POSITIVE ENERGY,P011,W M Lai,P F Yiu,113.0,1185.0,,,,,,,,,,,2014-262,,,,0,,,,,1
+WV-A,3.0,BERNARD'S CHOICE,N156,M Chadwick,P O'Sullivan,131.0,1087.0,,,,,,,,,,,2014-262,,,,0,,,,,1
+WV,7.0,JOYFUL PARK,S382,M L Yeung,T P Yung,114.0,,,,,,,,,,,,2014-273,,,,0,,,,,1
+WV,,SEA SMOKE,P432,K Teetan,C S Shum,125.0,1186.0,,,,,,,,,,,2014-274,,,,0,,,,,1
+WV,,ELITE SPIRIT,S200,B Prebble,W Y So,130.0,1173.0,,,,,,,,,,,2014-275,,,,0,,,,,1
+WV,,LUCKY SCEPTER,N174,N Rawiller,K W Lui,130.0,1058.0,,,,,,,,,,,2014-278,,,,0,,,,,1
+TNP,7.0,MASTER MIND,S433,G Mosse,D Cruz,125.0,1125.0,10.0,,,,,,,8.5,,,2014-278,,,,0,,,0.11764705882352941,,2
+WV,6.0,SECRET SHAM,P174,B Prebble,J Moore,122.0,1159.0,,,,,,,,,,,2014-280,,,,0,,,,,1
+WV,,RED ADVENTURE,N158,H W Lai,A Lee,122.0,1098.0,,,,,,,,,,,2014-284,,,,0,,,,,1
+WV,,JOYFUL MOMENTS,T134,O Doleuze,R Gibson,125.0,,,,,,,,,,,,2014-287,,,,0,,,,,1
+WV,,FAMILY INTERESTS,P437,J Moreira,C Fownes,127.0,1150.0,,,,,,,,,,,2014-295,,,,0,,,,,1
+WV,,STAR TRACK,S139,U Rispoli,P O'Sullivan,123.0,1222.0,,,,,,,,,,,2014-310,,,,0,,,,,1
+UR,3.0,FAIR WIND,P349,D Whyte,K L Man,131.0,1204.0,2.0,,,,,,,9.3,,,2014-302,,,,0,,,0.1075268817204301,,2
+WV,8.0,BERLINSKI,P014,U Rispoli,D J Hall,119.0,,,,,,,,,,,,2014-307,,,,0,,,,,1
+WV,,LOVELY DELOVELY,S022,K C Ng,D Cruz,128.0,,,,,,,,,,,,2014-308,,,,0,,,,,1
+WV,,TOO FAST,S308,N Rawiller,J Moore,129.0,1172.0,,,,,,,,,,,2014-309,,,,0,,,,,1
+WX,3.0,SOUTHERN SPRINGS,P139,T H So,C S Shum,128.0,1126.0,,,,,,,,,,,2014-315,,,,0,,,,,1
+WV,,GRIFFINDOR,P153,K C Leung,J Moore,114.0,1135.0,,,,,,,,,,,2014-318,,,,0,,,,,1
+WV,,BEST SHOW,N438,---,C Fownes,130.0,,,,,,,,,,,,2014-325,,,,0,,,,,1
+WV-A,7.0,GOOD TREASURE,P193,M Demuro,T K Ng,124.0,1114.0,,,,,,,,,,,2014-327,,,,0,,,,,1
+UR,2.0,GO BABY GO,N033,A Suborics,C H Yip,123.0,1115.0,1.0,,,,,,,34.0,,,2014-334,,,,0,,,0.029411764705882353,,2
+WV,,MULTIVICTORY,P254,K C Ng,A S Cruz,123.0,,,,,,,,,,,,2014-346,,,,0,,,,,1
+WV-A,5.0,FIGHT HERO,T186,K Teetan,Y S Tsui,126.0,1117.0,,,,,,,,,,,2014-346,,,,0,,,,,1
+WV-A,1.0,FIGHTING CHAMP,T162,N Rawiller,J Moore,133.0,1043.0,,,,,,,,,,,2014-341,,,,0,,,,,1
+WV,3.0,GUN PIT,S183,C Y Ho,C Fownes,126.0,1096.0,,,,,,,,,,,2014-352,,,,0,,,,,1
+WV-A,5.0,TRAVEL BRAND,N112,A Suborics,C H Yip,119.0,1050.0,,,,,,,,,,,2014-352,,,,0,,,,,1
+DISQ,1.0,HARBOUR MASTER,S145,J Moreira,J Moore,133.0,1162.0,1.0,0.5,6.0,4.0,6.0,6.0,108.42,3.1,1.0,,2014-352,,4.6,,0,,,0.3225806451612903,,0
+WV,,EAGLE POWER,P038,Y T Cheng,C W Chang,130.0,1102.0,,,,,,,,,,,2014-364,,,,0,,,,,1
+WV,,IMPERIAL FIGHTER,S348,M Guyon,A T Millard,126.0,1076.0,,,,,,,,,,,2014-369,,,,0,,,,,1
+UR,1.0,GORGEOUS DEBUT,P369,M Guyon,C S Shum,133.0,1153.0,6.0,,,,,,,4.6,,,2014-371,,,,0,,,0.2173913043478261,,2
+WV,,APACHE SPIRIT,T095,K Teetan,J Moore,133.0,,,,,,,,,,,,2014-372,,,,0,,,,,1
+PU,5.0,SNOW SLIDER,P438,U Rispoli,P F Yiu,130.0,1103.0,3.0,,9.0,,,,,28.0,,,2014-373,,9.0,,0,,,0.03571428571428571,,2
+WV-A,9.0,LOTUS BREEZE,T112,O Doleuze,W Y So,120.0,1064.0,,,,,,,,,,,2014-382,,,,0,,,,,1
+WV-A,7.0,LUCKY PLACE,T004,C K Tong,W Y So,123.0,1045.0,,,,,,,,,,,2014-374,,,,0,,,,,1
+WV,,BRILLIANTSHIP,T180,C K Tong,P F Yiu,112.0,1144.0,,,,,,,,,,,2014-379,,,,0,,,,,1
+WV,1.0,MILITARY ATTACK,N175,Z Purton,C Fownes,133.0,1026.0,,,,,,,,,,,2014-380,,,,0,,,,,1
+WV,9.0,RAINBOW CHIC,P118,C Y Ho,C Fownes,113.0,1115.0,,,,,,,,,,,2014-380,,,,0,,,,,1
+WX,,SILVER GATSBY,T161,---,P O'Sullivan,127.0,1123.0,,,,,,,,,,,2014-381,,,,0,,,,,1
+WV-A,13.0,ANDOYAS,T109,T H So,L Ho,113.0,998.0,,,,,,,,,,,2014-400,,,,0,,,,,1
+FE,2.0,REBORN TO WIN,S132,N Callan,P F Yiu,133.0,1056.0,1.0,,6.0,,,,,4.8,,,2014-393,,6.0,,0,,,0.20833333333333334,,2
+WV,6.0,TRAVEL BRAND,N112,B Prebble,C H Yip,123.0,1069.0,,,,,,,,,,,2014-395,,,,0,,,,,1
+PU,11.0,SILVER MISSION,S450,C Y Ho,Y S Tsui,121.0,1116.0,9.0,,3.0,5.0,,,,99.0,,,2014-403,,4.0,,0,,,0.010101010101010102,,2
+WV,9.0,GRAND CHAMPION,M319,K C Leung,P O'Sullivan,121.0,1192.0,,,,,,,,,,,2014-404,,,,0,,,,,1
+WV,,KIROV,S277,N Rawiller,D J Hall,133.0,1225.0,,,,,,,,,,,2014-405,,,,0,,,,,1
+WV,,MARK TWO,P065,O Doleuze,T P Yung,124.0,1190.0,,,,,,,,,,,2014-405,,,,0,,,,,1
+WV,,YOU ARE THE ONE,P015,C Y Lui,P F Yiu,123.0,1074.0,,,,,,,,,,,2014-415,,,,0,,,,,1
+WV-A,9.0,RAGING BULL,S370,N Rawiller,J Size,123.0,1114.0,,,,,,,,,,,2014-423,,,,0,,,,,1
+WV-A,9.0,COLOSSUS,T170,T Berry,J Moore,123.0,1158.0,,,,,,,,,,,2014-428,,,,0,,,,,1
+WV-A,6.0,TING KA PALACE,T066,Y T Cheng,T P Yung,125.0,1069.0,,,,,,,,,,,2014-434,,,,0,,,,,1
+WV-A,5.0,BETA HEDGE,S232,H W Lai,K W Lui,128.0,1185.0,,,,,,,,,,,2014-441,,,,0,,,,,1
+WV,,GREAT SPIRIT,P037,---,P F Yiu,115.0,1064.0,,,,,,,,,,,2014-448,,,,0,,,,,1
+WV,12.0,FANTASTIC KAKA,P363,T H So,L Ho,116.0,1101.0,,,,,,,,,,,2014-468,,,,0,,,,,1
+WV-A,7.0,DINING STAR,P161,H W Lai,C S Shum,120.0,1212.0,,,,,,,,,,,2014-471,,,,0,,,,,1
+WV,,ROBUST MOMENTUM,P422,C Y Ho,C Fownes,123.0,,,,,,,,,,,,2014-473,,,,0,,,,,1
+WV,,ENTHUSIASM,P127,D Whyte,D E Ferraris,126.0,1131.0,,,,,,,,,,,2014-474,,,,0,,,,,1
+WV,,HAY GO LUCKY,T023,M L Yeung,K W Lui,119.0,1097.0,,,,,,,,,,,2014-480,,,,0,,,,,1
+WV,,GRACYTOM,L408,K C Leung,P O'Sullivan,113.0,,,,,,,,,,,,2014-487,,,,0,,,,,1
+WV,3.0,YOUNG RANGER,S435,Z Purton,C S Shum,131.0,1141.0,,,,,,,,,,,2014-490,,,,0,,,,,1
+WV,,SCIMITAR,S161,D Whyte,R Gibson,117.0,1202.0,,,,,,,,,,,2014-494,,,,0,,,,,1
+WV-A,12.0,HAPPY METEOR,T171,D Lane,J Moore,119.0,1157.0,,,,,,,,,,,2014-523,,,,0,,,,,1
+WV-A,12.0,MI SAVVY BOY,S381,Y T Cheng,R Gibson,118.0,1097.0,,,,,,,,,,,2014-521,,,,0,,,,,1
+WV,,DIVINE TEN,P391,J Moreira,Y S Tsui,126.0,1204.0,,,,,,,,,,,2014-522,,,,0,,,,,1
+WV,,SEA FURY,P048,K Teetan,D E Ferraris,113.0,995.0,,,,,,,,,,,2014-525,,,,0,,,,,1
+WV,,CHANS DELIGHT,P420,K C Ng,P F Yiu,117.0,,,,,,,,,,,,2014-526,,,,0,,,,,1
+WV,,BETA HEDGE,S232,---,K W Lui,132.0,1210.0,,,,,,,,,,,2014-528,,,,0,,,,,1
+WV,,G-ONE BO BO,S374,K Teetan,J Size,124.0,1064.0,,,,,,,,,,,2014-529,,,,0,,,,,1
+FE,3.0,COLLAGEN,P302,N Callan,P O'Sullivan,130.0,1165.0,3.0,,3.0,5.0,3.0,,,3.8,,,2014-529,,3.6666666666666665,,0,,,0.2631578947368421,,2
+UR,6.0,TING KA PALACE,T066,Y T Cheng,T P Yung,128.0,1065.0,14.0,,8.0,2.0,6.0,,,99.0,,,2014-529,,5.333333333333333,,0,,,0.010101010101010102,,2
+FE,8.0,LEAN JOURNEY,S389,Z Purton,C H Yip,126.0,1083.0,5.0,,9.0,8.0,5.0,,,4.4,,,2014-529,,7.333333333333333,,0,,,0.22727272727272727,,2
+WV-A,4.0,FULL GLORY,T092,A Suborics,A S Cruz,128.0,1058.0,,,,,,,,,,,2014-530,,,,0,,,,,1
+WV,,GLAMOROUS RYDER,S007,K C Leung,P O'Sullivan,115.0,1097.0,,,,,,,,,,,2014-536,,,,0,,,,,1
+WV,3.0,ALBICELESTE,P273,N Rawiller,J Moore,130.0,1037.0,,,,,,,,,,,2014-542,,,,0,,,,,1
+WV,,AMAZING KIDS,T179,K Teetan,J Size,130.0,,,,,,,,,,,,2014-552,,,,0,,,,,1
+WV,,BUNKER SHOT,S137,C Y Ho,C Fownes,129.0,,,,,,,,,,,,2014-545,,,,0,,,,,1
+WV,,LUCKY CELEBRITY,S392,---,W Y So,120.0,,,,,,,,,,,,2014-549,,,,0,,,,,1
+WV,,KING DERBY,P225,---,C S Shum,115.0,1082.0,,,,,,,,,,,2014-550,,,,0,,,,,1
+WV,,DOUBLE POINT,S246,C K Tong,C Fownes,125.0,989.0,,,,,,,,,,,2014-557,,,,0,,,,,1
+WV,,RIDE WITH THE WIND,L183,A Suborics,K W Lui,126.0,1008.0,,,,,,,,,,,2014-559,,,,0,,,,,1
+WV,4.0,GOODHEART SUCCESS,S162,J Moreira,C S Shum,127.0,1070.0,,,,,,,,,,,2014-559,,,,0,,,,,1
+WV,,HAPPY METEOR,T171,T Berry,J Moore,117.0,,,,,,,,,,,,2014-570,,,,0,,,,,1
+WV,,LINE SEEKER,S269,Z Purton,P O'Sullivan,121.0,1070.0,,,,,,,,,,,2014-570,,,,0,,,,,1
+WV-A,8.0,MOTIF,T065,D Whyte,K L Man,126.0,1177.0,,,,,,,,,,,2014-563,,,,0,,,,,1
+WV-A,11.0,BORN TO WIN,N386,B Prebble,C Fownes,122.0,1018.0,,,,,,,,,,,2014-563,,,,0,,,,,1
+WV,,HARD BALL GET,P373,T Berry,D J Hall,131.0,,,,,,,,,,,,2014-564,,,,0,,,,,1
+WV,,ADMIRAL LORD,P093,A Suborics,A Schutz,125.0,1092.0,,,,,,,,,,,2014-565,,,,0,,,,,1
+WV,,PACKING GO GO,T110,---,A Schutz,117.0,1008.0,,,,,,,,,,,2014-566,,,,0,,,,,1
+WV-A,4.0,FLYING MOOCHI,T116,C Y Ho,Y S Tsui,126.0,1078.0,,,,,,,,,,,2014-566,,,,0,,,,,1
+WX-A,12.0,EAGLE POWER,P038,K C Ng,C W Chang,108.0,1098.0,,,,,,,,,,,2014-569,,,,0,,,,,1
+WV,,POSITIVE ENERGY,P011,C K Tong,D Cruz,111.0,,,,,,,,,,,,2014-571,,,,0,,,,,1
+WV,,SO FAST,S419,J Moreira,J Size,126.0,,,,,,,,,,,,2014-581,,,,0,,,,,1
+WV,,SLEDGE HAMMER,N405,H W Lai,C S Shum,115.0,,,,,,,,,,,,2014-582,,,,0,,,,,1
+WV-A,5.0,CALIFORNIA CHARIOT,T097,K C Ng,A S Cruz,125.0,1072.0,,,,,,,,,,,2014-582,,,,0,,,,,1
+DNF,4.0,HEY CHEERS,P115,C Y Ho,P O'Sullivan,122.0,1107.0,12.0,,11.0,10.0,11.0,,,26.0,,,2014-592,,10.666666666666666,,0,,,0.038461538461538464,,2
+WV,,JOYEUX,S340,Z Purton,C Fownes,128.0,1101.0,,,,,,,,,,,2014-594,,,,0,,,,,1
+WV,,PRINCIPAL,P108,B Prebble,J Moore,123.0,1139.0,,,,,,,,,,,2014-607,,,,0,,,,,1
+WV,,CHATER ROCK,S223,N Callan,D E Ferraris,118.0,1098.0,,,,,,,,,,,2014-604,,,,0,,,,,1
+PU,1.0,CALIFORNIA MEMORY,L135,A Suborics,A S Cruz,133.0,994.0,6.0,,12.0,12.0,12.0,13.0,,20.0,,,2014-605,,12.25,,0,,,0.05,,2
+WV-A,12.0,LOYAL CRAFTSMAN,S354,K Teetan,Y S Tsui,113.0,1016.0,,,,,,,,,,,2014-608,,,,0,,,,,1
+WV-A,3.0,THE PALADIN,T328,Z Purton,C Fownes,127.0,1095.0,,,,,,,,,,,2014-609,,,,0,,,,,1
+WV,,NAUGHTY BABY,N346,K C Ng,A S Cruz,111.0,1119.0,,,,,,,,,,,2014-620,,,,0,,,,,1
+WV,,HAPPY FRIENDSHIP,S074,T H So,C W Chang,112.0,955.0,,,,,,,,,,,2014-628,,,,0,,,,,1
+WV,,CHINA POWER,M400,K Teetan,A T Millard,127.0,1094.0,,,,,,,,,,,2014-635,,,,0,,,,,1
+WV,,IMPERIAL GALLANTRY,T028,Y T Cheng,P O'Sullivan,123.0,1099.0,,,,,,,,,,,2014-638,,,,0,,,,,1
+WX-A,13.0,THE SHOW,T256,W M Lai,C H Yip,119.0,1075.0,,,,,,,,,,,2014-641,,,,0,,,,,1
+WV,,COLOURFUL PROFIT,S123,K C Leung,C S Shum,123.0,1160.0,,,,,,,,,,,2014-645,,,,0,,,,,1
+WV,9.0,CHEERFUL FRAME,S300,W M Lai,C H Yip,118.0,1158.0,,,,,,,,,,,2014-646,,,,0,,,,,1
+WV-A,3.0,CALIFORNIA CHARIOT,T097,C Y Ho,A S Cruz,128.0,1077.0,,,,,,,,,,,2014-647,,,,0,,,,,1
+WV,9.0,FABIO,S239,D Whyte,W Y So,119.0,1074.0,,,,,,,,,,,2014-647,,,,0,,,,,1
+WV,,CROATIA,P132,D Lane,C W Chang,123.0,,,,,,,,,,,,2014-653,,,,0,,,,,1
+WV,,FULL TALENT,P446,G Mosse,R Gibson,130.0,1244.0,,,,,,,,,,,2014-662,,,,0,,,,,1
+WV,,ENDORSING,S108,K Teetan,R Gibson,118.0,1077.0,,,,,,,,,,,2014-656,,,,0,,,,,1
+WV,4.0,BLISS CARTEL,S202,M L Yeung,C S Shum,125.0,1070.0,,,,,,,,,,,2014-663,,,,0,,,,,1
+WV,,AGIAAL,N177,Y T Cheng,A Schutz,116.0,1091.0,,,,,,,,,,,2014-669,,,,0,,,,,1
+WV,,PRECISION KING,P134,O Doleuze,T P Yung,124.0,1150.0,,,,,,,,,,,2014-670,,,,0,,,,,1
+WV,,BUNKER SHOT,S137,C Y Ho,C Fownes,131.0,1058.0,,,,,,,,,,,2014-671,,,,0,,,,,1
+WV,,ELITE PRIDE,S325,M Chadwick,J Moore,117.0,,,,,,,,,,,,2014-671,,,,0,,,,,1
+WV,,SUPER KING STAR,S302,T H So,R Gibson,113.0,1042.0,,,,,,,,,,,2014-675,,,,0,,,,,1
+WV,,SUM WIN DRAGON,S148,K C Leung,A Lee,112.0,1059.0,,,,,,,,,,,2014-676,,,,0,,,,,1
+WV,4.0,SAVVY NATURE,T127,N Callan,J Moore,126.0,1256.0,,,,,,,,,,,2014-677,,,,0,,,,,1
+WV,,PENANG HALL,T062,J Moreira,D J Hall,133.0,,,,,,,,,,,,2014-691,,,,0,,,,,1
+WV,8.0,BEST SHOW,N438,C K Tong,C Fownes,116.0,1047.0,,,,,,,,,,,2014-702,,,,0,,,,,1
+WV,,APOLLO CAVALIER,N262,C K Tong,Y S Tsui,114.0,1059.0,,,,,,,,,,,2014-707,,,,0,,,,,1
+WV,,FREE NOVEMBER,T123,M Chadwick,R Gibson,122.0,,,,,,,,,,,,2014-714,,,,0,,,,,1
+WV,11.0,GLORIOUS VICTORY,S369,O Doleuze,C S Shum,123.0,995.0,,,,,,,,,,,2014-718,,,,0,,,,,1
+FE,2.0,GIDEON,S134,K Teetan,P O'Sullivan,131.0,1128.0,1.0,,,,,,,9.0,,,2014-721,,,,0,,,0.1111111111111111,,2
+WV,8.0,HIDDEN VALUE,S126,Z Purton,C Fownes,124.0,1101.0,,,,,,,,,,,2014-724,,,,0,,,,,1
+WV-A,11.0,NOBLE DELUXE,M063,H N Wong,D Cruz,115.0,1046.0,,,,,,,,,,,2014-725,,,,0,,,,,1
+WV,,FOODIE,S434,A Suborics,C S Shum,121.0,1042.0,,,,,,,,,,,2014-732,,,,0,,,,,1
+WV,,MULTIEXPRESS,P029,M Chadwick,A S Cruz,119.0,1123.0,,,,,,,,,,,2014-745,,,,0,,,,,1
+WV,7.0,LAUDABLE VIRTUE,S257,T H So,L Ho,126.0,1048.0,,,,,,,,,,,2014-737,,,,0,,,,,1
+WV,,HELLO KIMBERLEY,P205,D Lane,C S Shum,129.0,1023.0,,,,,,,,,,,2014-741,,,,0,,,,,1
+WV,,DYNAMIC VOYAGE,P066,Y T Cheng,L Ho,129.0,1110.0,,,,,,,,,,,2014-744,,,,0,,,,,1
+WV,12.0,PEARL WARM WARM,T183,K C Leung,P O'Sullivan,121.0,1068.0,,,,,,,,,,,2014-744,,,,0,,,,,1
+WV,12.0,PEACE COMBINATION,T091,C Y Ho,C Fownes,113.0,1042.0,,,,,,,,,,,2014-749,,,,0,,,,,1
+WV,,GOLDEN PARTNERS,S286,C K Tong,P F Yiu,116.0,1048.0,,,,,,,,,,,2014-752,,,,0,,,,,1
+WV-A,3.0,TO-KALON,S092,K C Ng,T P Yung,125.0,1115.0,,,,,,,,,,,2014-759,,,,0,,,,,1
+WV,,JOYEUX,S340,Z Purton,C Fownes,133.0,1109.0,,,,,,,,,,,2014-762,,,,0,,,,,1
+WV,,SUPER ABUNDANTE,S004,Y T Cheng,Y S Tsui,120.0,1088.0,,,,,,,,,,,2014-763,,,,0,,,,,1
+WV,,LIGHTNING AND GOLD,P354,W M Lai,C H Yip,114.0,1026.0,,,,,,,,,,,2014-764,,,,0,,,,,1
+WV,,GLOBAL FAME,M335,C Y Ho,R Gibson,119.0,1163.0,,,,,,,,,,,2014-767,,,,0,,,,,1
+PU,1.0,LET ME GO,P215,G Mosse,J Moore,133.0,1136.0,3.0,,9.0,10.0,14.0,,,9.9,,,2014-777,,11.0,,0,,,0.10101010101010101,,2
+WV,,MONEY CAFE,S031,W M Lai,C H Yip,124.0,,,,,,,,,,,,2014-773,,,,0,,,,,1
+WV,11.0,TWIN DELIGHT,S125,C K Tong,C Fownes,111.0,1059.0,,,,,,,,,,,2014-775,,,,0,,,,,1
+WV,6.0,EVERYONE'S CHOICE,P208,N Callan,K L Man,126.0,1144.0,,,,,,,,,,,2015-001,,,,0,,,,,1
+WV,,PACKING GO GO,T110,M L Yeung,A Schutz,114.0,1011.0,,,,,,,,,,,2015-010,,,,0,,,,,1
+WV,8.0,WINNER ST PAUL'S,T027,D Whyte,C H Yip,120.0,1075.0,,,,,,,,,,,2015-002,,,,0,,,,,1
+WV,,HEAVENISARACEHORSE,P398,Y T Cheng,A Schutz,130.0,1088.0,,,,,,,,,,,2015-004,,,,0,,,,,1
+WV,4.0,MOTIF,T065,G Mosse,K L Man,130.0,1158.0,,,,,,,,,,,2015-006,,,,0,,,,,1
+WV,1.0,APPROVE,N299,M L Yeung,A S Cruz,131.0,1146.0,,,,,,,,,,,2015-017,,,,0,,,,,1
+WV,11.0,SECRET CODE,S229,M L Yeung,C S Shum,115.0,,,,,,,,,,,,2015-023,,,,0,,,,,1
+WV,,GLORY HORSIE,M273,N Callan,D Cruz,125.0,1237.0,,,,,,,,,,,2015-032,,,,0,,,,,1
+WV,7.0,BEST TANGO,S121,B Prebble,W Y So,122.0,1069.0,,,,,,,,,,,2015-033,,,,0,,,,,1
+WV,2.0,HARD BALL GET,P373,N Callan,D J Hall,130.0,1036.0,,,,,,,,,,,2015-039,,,,0,,,,,1
+DNF,7.0,MY CUP OVERFLOWS,P378,D Whyte,R Gibson,129.0,1155.0,4.0,,4.0,,,,,17.0,,,2015-040,,4.0,,0,,,0.058823529411764705,,2
+WV,1.0,FLYING CHAPARRAL,M245,K K Chiong,K W Lui,123.0,1158.0,,,,,,,,,,,2015-043,,,,0,,,,,1
+WV,,HAPPY BAO BEI,S172,R Fourie,Y S Tsui,120.0,1156.0,,,,,,,,,,,2015-044,,,,0,,,,,1
+WV,,ASIA RISING,S159,---,W Y So,127.0,1160.0,,,,,,,,,,,2015-060,,,,0,,,,,1
+WV,11.0,SUPER MAN,T213,C K Tong,W Y So,115.0,1197.0,,,,,,,,,,,2015-061,,,,0,,,,,1
+WV,12.0,TIANHUANG,T303,D Whyte,J Moore,116.0,,,,,,,,,,,,2015-061,,,,0,,,,,1
+DNF,1.0,FISHKING THUNDER,T084,C Schofield,D E Ferraris,133.0,1099.0,2.0,,5.0,5.0,12.0,,,51.0,,,2015-065,,7.333333333333333,,0,,,0.0196078431372549,,2
+WX-A,8.0,TO-KALON,S092,M Chadwick,T P Yung,126.0,1124.0,,,,,,,,,,,2015-065,,,,0,,,,,1
+WV-A,14.0,TEAM FORTUNE,T306,C Y Ho,W Y So,116.0,1181.0,,,,,,,,,,,2015-083,,,,0,,,,,1
+WV,6.0,GREAT TOPLIGHT,T031,N Rawiller,C Fownes,125.0,1068.0,,,,,,,,,,,2015-085,,,,0,,,,,1
+WV,,ARGENTUM,T201,T H So,D J Hall,127.0,1052.0,,,,,,,,,,,2015-088,,,,0,,,,,1
+,,SILVER BAUHINIA,T044,---,Y S Tsui,,1138.0,,,,,,,,,,,2015-089,,,,0,,,,,0
+WV,11.0,MOLLY'S JADE STAR,T216,Z Purton,P F Yiu,119.0,1153.0,,,,,,,,,,,2015-097,,,,0,,,,,1
+PU,2.0,JUMBO SPIRIT,T038,B Prebble,C Fownes,129.0,1146.0,6.0,,4.0,6.0,11.0,,,7.3,,,2015-106,,7.0,,0,,,0.136986301369863,,2
+WV,5.0,SAVVY NATURE,T127,J Moreira,J Moore,129.0,1245.0,,,,,,,,,,,2015-120,,,,0,,,,,1
+WX,,PACKING SPECIAL,T228,K K Chiong,D Cruz,116.0,,,,,,,,,,,,2015-115,,,,0,,,,,1
+UR,3.0,RED MARVEL,T417,J Moreira,J Size,131.0,1063.0,3.0,,,,,,,31.0,,,2015-117,,,,0,,,0.03225806451612903,,2
+WV,8.0,WONDERFUL COUPLES,T206,C Y Ho,C Fownes,124.0,1146.0,,,,,,,,,,,2015-128,,,,0,,,,,1
+UR,4.0,AFFLUENCE OF RAIN,L363,R Fourie,D E Ferraris,129.0,1194.0,13.0,,,,,,,99.0,,,2015-131,,,,0,,,0.010101010101010102,,2
+WV,,JETWINGS,T124,B Prebble,R Gibson,123.0,1156.0,,,,,,,,,,,2015-149,,,,0,,,,,1
+WV-A,4.0,THUNDER DASH,T133,K C Leung,P F Yiu,125.0,1056.0,,,,,,,,,,,2015-143,,,,0,,,,,1
+WV,,GRASSLAND DRAGON,S201,---,C H Yip,122.0,1171.0,,,,,,,,,,,2015-150,,,,0,,,,,1
+WV-A,8.0,ENCHANTING DIAMOND,S136,N Rawiller,C W Chang,128.0,1048.0,,,,,,,,,,,2015-150,,,,0,,,,,1
+WV,,HORSE OF FORTUNE,T118,K Teetan,A T Millard,124.0,1054.0,,,,,,,,,,,2015-160,,,,0,,,,,1
+WV,,SKYROCKETS,T096,K C Leung,P F Yiu,114.0,1170.0,,,,,,,,,,,2015-160,,,,0,,,,,1
+WV-A,14.0,CONSISTENT,T045,K Teetan,T P Yung,114.0,974.0,,,,,,,,,,,2015-153,,,,0,,,,,1
+WV,,ELITE PRIDE,S325,T H So,A Schutz,114.0,1078.0,,,,,,,,,,,2015-162,,,,0,,,,,1
+WV,,HEART WOOD,M378,H N Wong,D E Ferraris,111.0,1169.0,,,,,,,,,,,2015-164,,,,0,,,,,1
+WV,,CALIFORNIA BOUNTY,P222,K C Ng,A S Cruz,121.0,1032.0,,,,,,,,,,,2015-167,,,,0,,,,,1
+WV,3.0,JET SET DRAGON,S384,N Rawiller,D Cruz,133.0,1162.0,,,,,,,,,,,2015-170,,,,0,,,,,1
+WV,11.0,HEARTLAND,M332,C Schofield,D E Ferraris,129.0,1083.0,,,,,,,,,,,2015-170,,,,0,,,,,1
+WV,,VICTORY BOYS,S355,T H So,D J Hall,124.0,,,,,,,,,,,,2015-171,,,,0,,,,,1
+WV,,EASTERN DRAGON,T077,K Teetan,S Woods,117.0,1107.0,,,,,,,,,,,2015-173,,,,0,,,,,1
+WV,,GROOVY,L401,C Schofield,T K Ng,117.0,1171.0,,,,,,,,,,,2015-173,,,,0,,,,,1
+WV,,PROFIT KEEPER,T229,K Teetan,P O'Sullivan,125.0,1223.0,,,,,,,,,,,2015-182,,,,0,,,,,1
+WV,1.0,FIGHT HERO,T186,B Prebble,Y S Tsui,133.0,1136.0,,,,,,,,,,,2015-184,,,,0,,,,,1
+TNP,11.0,KING DERBY,P225,V Cheminaud,C S Shum,119.0,1113.0,4.0,,,,,,,60.0,,,2015-186,,,,0,,,0.016666666666666666,,2
+UR,12.0,RHODE ASSASSIN,T423,V Cheminaud,C S Shum,118.0,1105.0,9.0,,,,,,,99.0,,,2015-197,,,,0,,,0.010101010101010102,,2
+WV,,NATURAL EIGHT,S243,C Y Ho,C Fownes,131.0,1046.0,,,,,,,,,,,2015-198,,,,0,,,,,1
+WV,,ALBICELESTE,P273,T H So,D J Hall,118.0,,,,,,,,,,,,2015-203,,,,0,,,,,1
+DNF,1.0,WIRE TO WIRE,S189,V Cheminaud,S Woods,133.0,1001.0,10.0,,8.0,10.0,,,,49.0,,,2015-206,,9.0,,0,,,0.02040816326530612,,2
+WV,,G-ONE BO BO,S374,K Teetan,J Size,120.0,1056.0,,,,,,,,,,,2015-207,,,,0,,,,,1
+WV-A,8.0,XINJIANG YARN,V035,G Benoist,P F Yiu,126.0,1231.0,,,,,,,,,,,2015-207,,,,0,,,,,1
+WV,,LIUZHOU WARRIOR,T271,B Prebble,W Y So,133.0,,,,,,,,,,,,2015-210,,,,0,,,,,1
+WV,,BEAR-POP,S321,---,J Moore,133.0,1110.0,,,,,,,,,,,2015-211,,,,0,,,,,1
+WV,10.0,MARVEL HERO,T311,K Teetan,C Fownes,120.0,998.0,,,,,,,,,,,2015-214,,,,0,,,,,1
+PU,8.0,ANDNOWURMINE,S403,C Y Ho,Y S Tsui,117.0,1195.0,9.0,,9.0,12.0,,,,67.0,,,2015-223,,10.5,,0,,,0.014925373134328358,,2
+WV-A,7.0,FILL POWER,S356,C K Tong,C W Chang,121.0,1008.0,,,,,,,,,,,2015-228,,,,0,,,,,1
+WV,3.0,DISCIPLES TWELVE,P018,B Prebble,C Fownes,131.0,1136.0,,,,,,,,,,,2015-232,,,,0,,,,,1
+WV-A,6.0,STRATEGIC ARMY,V004,J McDonald,C Fownes,126.0,1044.0,,,,,,,,,,,2015-241,,,,0,,,,,1
+WV,,AMAZINGLY,N384,K Tosaki,D E Ferraris,132.0,,,,,,,,,,,,2015-242,,,,0,,,,,1
+UR,12.0,GENTILIS,S011,K K Chiong,C H Yip,106.0,1076.0,3.0,,1.0,1.0,,,,99.0,,,2015-246,,1.0,,0,,,0.010101010101010102,,2
+WX-A,13.0,STRATHMORE,S206,R Moore,A T Millard,126.0,1203.0,,,,,,,,,,,2015-248,,,,0,,,,,1
+WV,8.0,GAILO CHOP,V612,C Soumillon,A de Watrigant,126.0,1111.0,,,,,,,,,,,2015-251,,,,0,,,,,1
+WV,,DIVINE CALLING,S282,C Y Ho,C Fownes,123.0,1168.0,,,,,,,,,,,2015-252,,,,0,,,,,1
+WX,4.0,HYPERSONIC,P176,A Suborics,W Y So,124.0,1198.0,,,,,,,,,,,2015-271,,,,0,,,,,1
+WV,5.0,MAJOR CONNECTION,V067,Y T Cheng,D J Hall,126.0,1083.0,,,,,,,,,,,2015-263,,,,0,,,,,1
+WV,,DYNAMIC VOYAGE,P066,G Benoist,L Ho,126.0,1129.0,,,,,,,,,,,2015-266,,,,0,,,,,1
+WV,,MY LEGEND,P387,K C Leung,A S Cruz,122.0,1154.0,,,,,,,,,,,2015-267,,,,0,,,,,1
+WV,5.0,SEA RUBY,S238,H N Wong,J Moore,112.0,1199.0,,,,,,,,,,,2015-268,,,,0,,,,,1
+WV,14.0,PACKING GO GO,T110,Y T Cheng,A Schutz,114.0,1027.0,,,,,,,,,,,2015-270,,,,0,,,,,1
+WV,,LET'S GOAL,M061,Y T Cheng,R Gibson,126.0,1106.0,,,,,,,,,,,2015-272,,,,0,,,,,1
+WV,,LITTLE RAINFOREST,N101,H W Lai,K L Man,113.0,1010.0,,,,,,,,,,,2015-272,,,,0,,,,,1
+WV,5.0,AMBITIOUS KING,P242,H N Wong,R Gibson,117.0,1189.0,,,,,,,,,,,2015-276,,,,0,,,,,1
+WV,,HELEN'S CHOICE,P185,H W Lai,K W Lui,114.0,1203.0,,,,,,,,,,,2015-277,,,,0,,,,,1
+WV,8.0,HEARTILY WINS,P424,R Fourie,A Lee,123.0,1062.0,,,,,,,,,,,2015-281,,,,0,,,,,1
+WV-A,8.0,NOBLE DELUXE,M063,K C Ng,D Cruz,116.0,1050.0,,,,,,,,,,,2015-286,,,,0,,,,,1
+PU,2.0,HAPPY CHAPPY,T217,V Cheminaud,P F Yiu,130.0,1164.0,8.0,,3.0,1.0,1.0,,,52.0,,,2015-287,,1.6666666666666667,,0,,,0.019230769230769232,,2
+WV,,RED KYLIN,T052,V Cheminaud,P F Yiu,119.0,1066.0,,,,,,,,,,,2015-288,,,,0,,,,,1
+WX-A,10.0,TENA CITY,T408,B Prebble,K W Lui,126.0,1131.0,,,,,,,,,,,2015-296,,,,0,,,,,1
+WV,,THOR THE GREATEST,P396,G Mosse,T P Yung,122.0,1165.0,,,,,,,,,,,2015-297,,,,0,,,,,1
+WV,,PREMIUM CHAMPION,T187,G Benoist,C Fownes,133.0,1095.0,,,,,,,,,,,2015-307,,,,0,,,,,1
+PU,1.0,OVETT,P351,N Callan,A T Millard,133.0,1137.0,5.0,,4.0,5.0,,,,6.4,,,2015-312,,4.5,,0,,,0.15625,,2
+WX,,CIRCUIT STAR,N220,---,K L Man,126.0,,,,,,,,,,,,2015-323,,,,0,,,,,1
+WV,,MY BLESSING,V164,D Whyte,C H Yip,125.0,,,,,,,,,,,,2015-328,,,,0,,,,,1
+WV-A,10.0,WINNING VIBE,V147,N Rawiller,C W Chang,125.0,1166.0,,,,,,,,,,,2015-328,,,,0,,,,,1
+WV,9.0,PENANG HALL,T062,N Callan,D J Hall,119.0,1232.0,,,,,,,,,,,2015-337,,,,0,,,,,1
+WV,12.0,GLENEALY PRIZE,T181,K C Leung,P O'Sullivan,113.0,1265.0,,,,,,,,,,,2015-337,,,,0,,,,,1
+WV-A,5.0,HIT A HOME RUN,N248,D Whyte,D J Hall,131.0,1098.0,,,,,,,,,,,2015-331,,,,0,,,,,1
+WV,,BORNTOACHIEVE,T313,R Moore,T P Yung,130.0,1090.0,,,,,,,,,,,2015-334,,,,0,,,,,1
+WV,,WORLD CITY,S019,---,T P Yung,124.0,1289.0,,,,,,,,,,,2015-341,,,,0,,,,,1
+WV,6.0,GLORY SUNSHINE,S313,S de Sousa,W Y So,121.0,1154.0,,,,,,,,,,,2015-341,,,,0,,,,,1
+WV,,TEN SPEED,T239,N Rawiller,C W Chang,132.0,1024.0,,,,,,,,,,,2015-347,,,,0,,,,,1
+WV,10.0,GORGEOUS KING,V118,H W Lai,K W Lui,119.0,1174.0,,,,,,,,,,,2015-351,,,,0,,,,,1
+WV,,KINGSFIELD,T403,D Whyte,R Gibson,128.0,1106.0,,,,,,,,,,,2015-352,,,,0,,,,,1
+WV-A,10.0,FOREVER FUN,S130,D Whyte,A Schutz,122.0,1037.0,,,,,,,,,,,2015-357,,,,0,,,,,1
+WV-A,8.0,GALLANT TRIUMPH,P173,G Mosse,C W Chang,122.0,1117.0,,,,,,,,,,,2015-361,,,,0,,,,,1
+WV,5.0,LUCKY NINE,L259,C Y Ho,C Fownes,126.0,1099.0,,,,,,,,,,,2015-363,,,,0,,,,,1
+WV-A,1.0,MR VANILLA,S209,R Moore,D E Ferraris,133.0,1052.0,,,,,,,,,,,2015-368,,,,0,,,,,1
+UR,7.0,FUNNY FORTUNE,P227,J Moreira,L Ho,122.0,1122.0,8.0,,2.0,3.0,4.0,,,2.0,,,2015-368,,3.0,,0,,,0.5,,2
+WV-A,11.0,NOBLE BUDDIES,T356,D Whyte,J Moore,117.0,1173.0,,,,,,,,,,,2015-370,,,,0,,,,,1
+WX,,PROMPT EXPRESS,T168,K Teetan,P F Yiu,115.0,1142.0,,,,,,,,,,,2015-372,,,,0,,,,,1
+WV,,CHEEKY TOO,T152,D Whyte,J Moore,121.0,,,,,,,,,,,,2015-386,,,,0,,,,,1
+WV,,VICTORY DAY,V079,M L Yeung,A Lee,119.0,,,,,,,,,,,,2015-386,,,,0,,,,,1
+WV,,HOXO,P131,Y T Cheng,L Ho,122.0,1082.0,,,,,,,,,,,2015-381,,,,0,,,,,1
+WV,,SILLY BUDDIES,S054,B Prebble,J Size,132.0,1076.0,,,,,,,,,,,2015-383,,,,0,,,,,1
+WV,,WAH MAY BABY,S247,K C Ng,A S Cruz,108.0,1145.0,,,,,,,,,,,2015-383,,,,0,,,,,1
+WV,,TRAVEL BROTHER,S107,Y T Cheng,R Gibson,115.0,1040.0,,,,,,,,,,,2015-385,,,,0,,,,,1
+WV-A,4.0,FOREVER FUN,S130,R Moore,A Schutz,123.0,1024.0,,,,,,,,,,,2015-387,,,,0,,,,,1
+WV-A,9.0,ALL TOGETHER,T420,H W Lai,A Lee,119.0,1085.0,,,,,,,,,,,2015-392,,,,0,,,,,1
+WV-A,8.0,MY FOLKS,T323,N Rawiller,C W Chang,125.0,1148.0,,,,,,,,,,,2015-393,,,,0,,,,,1
+WV,,STRIKING STAR,V015,M L Yeung,A Lee,114.0,1126.0,,,,,,,,,,,2015-395,,,,0,,,,,1
+UR,1.0,JADE FORTUNE,V020,M Rodd,K L Man,133.0,1108.0,1.0,,,,,,,99.0,,,2015-395,,,,0,,,0.010101010101010102,,2
+WV,,JADE PIPPO,P052,H N Wong,Y S Tsui,112.0,1050.0,,,,,,,,,,,2015-398,,,,0,,,,,1
+DNF,13.0,GOLDLAND DANCER,N316,H W Lai,S Woods,119.0,1172.0,6.0,,14.0,,,,,21.0,,,2015-405,,14.0,,0,,,0.047619047619047616,,2
+WV,,WAH MAY FRIEND,T309,K C Ng,A S Cruz,127.0,,,,,,,,,,,,2015-406,,,,0,,,,,1
+WV-A,1.0,OCTAL LUCK,T205,B Prebble,A Lee,133.0,1262.0,,,,,,,,,,,2015-408,,,,0,,,,,1
+WX,,KING OF HOUSEHOLD,P444,K C Ng,D J Hall,126.0,,,,,,,,,,,,2015-410,,,,0,,,,,1
+DNF,7.0,ADDOLE,S056,J Moreira,W Y So,127.0,1171.0,4.0,,5.0,9.0,,,,4.6,,,2015-411,,7.0,,0,,,0.2173913043478261,,2
+WV-A,5.0,HIDDEN VALUE,S126,C Y Ho,C Fownes,124.0,1123.0,,,,,,,,,,,2015-414,,,,0,,,,,1
+WV,4.0,GOODHEART SUCCESS,S162,K C Leung,C S Shum,121.0,,,,,,,,,,,,2015-420,,,,0,,,,,1
+WV,,ACUMEN,T026,H N Wong,C S Shum,125.0,1129.0,,,,,,,,,,,2015-427,,,,0,,,,,1
+WV,,HO IN ONE,N382,R Moore,S Woods,123.0,1204.0,,,,,,,,,,,2015-444,,,,0,,,,,1
+WV-A,8.0,BEAR RAPPER,S337,G Lerena,D E Ferraris,124.0,1171.0,,,,,,,,,,,2015-439,,,,0,,,,,1
+WV,9.0,THEWIZARDOFOZ,T251,J Moreira,J Size,126.0,,,,,,,,,,,,2015-442,,,,0,,,,,1
+WV,7.0,SWEET BEAN,S205,C Y Ho,C Fownes,122.0,1003.0,,,,,,,,,,,2015-445,,,,0,,,,,1
+WV-A,7.0,INDIGO WAY,M227,C K Tong,K W Lui,122.0,1137.0,,,,,,,,,,,2015-446,,,,0,,,,,1
+WV,6.0,LONDON CITY,T080,E da Silva,K L Man,125.0,1142.0,,,,,,,,,,,2015-448,,,,0,,,,,1
+WV,,GREAT RUN,P223,M Chadwick,A T Millard,117.0,1120.0,,,,,,,,,,,2015-451,,,,0,,,,,1
+WV,,CARTOON FAY FAY,N014,C Schofield,A T Millard,119.0,1125.0,,,,,,,,,,,2015-462,,,,0,,,,,1
+WV,,EASY HEDGE,T409,J Moreira,J Size,117.0,1075.0,,,,,,,,,,,2015-462,,,,0,,,,,1
+WV,5.0,BISHOP'S LEAP,V190,K C Ng,A S Cruz,119.0,975.0,,,,,,,,,,,2015-462,,,,0,,,,,1
+FE,11.0,HARD BALL GET,P373,C Schofield,D J Hall,118.0,1028.0,7.0,,4.0,5.0,3.0,,,16.0,,,2015-463,,4.0,,0,,,0.0625,,2
+WV,,RAPID TRIUMPH,S438,J Moreira,T P Yung,119.0,,,,,,,,,,,,2015-468,,,,0,,,,,1
+WV,,PACKING DRAGON,T230,G Lerena,P F Yiu,123.0,,,,,,,,,,,,2015-471,,,,0,,,,,1
+PU,7.0,FOREST COLOURS,P167,B Prebble,K W Lui,121.0,1124.0,12.0,,,,,,,7.6,,,2015-472,,,,0,,,0.13157894736842105,,2
+WV,14.0,SLEDGE HAMMER,N405,K Teetan,A Schutz,117.0,1211.0,,,,,,,,,,,2015-475,,,,0,,,,,1
+WV,,SO CAFFE,S258,C Y Ho,C Fownes,131.0,1138.0,,,,,,,,,,,2015-476,,,,0,,,,,1
+WV,,MODERN FORTUNE,T081,J Moreira,J Size,128.0,1011.0,,,,,,,,,,,2015-484,,,,0,,,,,1
+WV,,HAPPY SUMMER,P327,Y T Cheng,K W Lui,124.0,1006.0,,,,,,,,,,,2015-499,,,,0,,,,,1
+PU,11.0,LEVEL PLAYER,N323,M L Yeung,C W Chang,116.0,1128.0,10.0,,9.0,14.0,,,,99.0,,,2015-494,,11.5,,0,,,0.010101010101010102,,2
+WX-A,10.0,BULLISH SMART,S221,C Y Ho,A S Cruz,119.0,1109.0,,,,,,,,,,,2015-495,,,,0,,,,,1
+WV,1.0,BEAUTY FLAME,S117,Z Purton,A S Cruz,133.0,1195.0,,,,,,,,,,,2015-506,,,,0,,,,,1
+WV,,FORZA AVANTI,V090,H N Wong,Y S Tsui,111.0,,,,,,,,,,,,2015-512,,,,0,,,,,1
+WV,,BEAUTY CONNECTION,T415,M Chadwick,A S Cruz,118.0,1143.0,,,,,,,,,,,2015-515,,,,0,,,,,1
+WV,5.0,VIVACIOUS WINNER,V061,G Lerena,Y S Tsui,130.0,1192.0,,,,,,,,,,,2015-519,,,,0,,,,,1
+WV,,FAIRY EAGLE,S122,K Teetan,D E Ferraris,125.0,1169.0,,,,,,,,,,,2015-523,,,,0,,,,,1
+WV,,HEAR THE ROAR,M152,---,S Woods,113.0,,,,,,,,,,,,2015-528,,,,0,,,,,1
+WV-A,13.0,SPRING WIN,V157,K Teetan,P F Yiu,119.0,1054.0,,,,,,,,,,,2015-530,,,,0,,,,,1
+WV,,INCREDIBLE FELLOW,S177,C Y Ho,R Gibson,116.0,1194.0,,,,,,,,,,,2015-535,,,,0,,,,,1
+WV,13.0,G-ONE BO BO,S374,K Teetan,J Size,117.0,1076.0,,,,,,,,,,,2015-535,,,,0,,,,,1
+WV,5.0,BORN IN CHINA,T103,D Whyte,K W Lui,122.0,1087.0,,,,,,,,,,,2015-539,,,,0,,,,,1
+WV,6.0,TRAVEL BROTHER,S107,Y T Cheng,Y S Tsui,121.0,1040.0,,,,,,,,,,,2015-539,,,,0,,,,,1
+PU,9.0,MR GENUINE,S253,T H So,D J Hall,111.0,1069.0,6.0,,7.0,,,,,9.1,,,2015-539,,7.0,,0,,,0.10989010989010989,,2
+WV,,GREAT CHARM,P111,N Callan,R Gibson,123.0,1215.0,,,,,,,,,,,2015-544,,,,0,,,,,1
+WV,,MERION,V080,Z Purton,P O'Sullivan,126.0,1219.0,,,,,,,,,,,2015-555,,,,0,,,,,1
+WV,,PLAIN BLUE BANNER,S070,D Whyte,D E Ferraris,129.0,1087.0,,,,,,,,,,,2015-546,,,,0,,,,,1
+WV,,A FAST ONE,S424,K Teetan,D E Ferraris,132.0,1072.0,,,,,,,,,,,2015-547,,,,0,,,,,1
+WV,6.0,KIRAM,T093,K K Chiong,D E Ferraris,112.0,,,,,,,,,,,,2015-553,,,,0,,,,,1
+WV-A,10.0,CRIMSON GLORY,V062,H N Wong,Y S Tsui,111.0,1002.0,,,,,,,,,,,2015-557,,,,0,,,,,1
+WV,,CASA MASTER,T160,N Rawiller,C S Shum,126.0,1146.0,,,,,,,,,,,2015-559,,,,0,,,,,1
+WV,1.0,KHAYA,P289,B Prebble,J Size,133.0,1063.0,,,,,,,,,,,2015-563,,,,0,,,,,1
+,,GREEN CARD,V126,---,J Moore,,1169.0,,,,,,,,,,,2015-569,,,,0,,,,,0
+WV-A,11.0,INVENTION MASTER,T395,Y T Cheng,K W Lui,120.0,1249.0,,,,,,,,,,,2015-570,,,,0,,,,,1
+WV,,BRIGHT CONCEPT,S038,T H So,W Y So,118.0,1166.0,,,,,,,,,,,2015-571,,,,0,,,,,1
+WV,,SMART DELIGHT,S402,O Doleuze,C Fownes,119.0,1149.0,,,,,,,,,,,2015-572,,,,0,,,,,1
+WV,,NONE OTHER,S349,M Chadwick,A S Cruz,127.0,1185.0,,,,,,,,,,,2015-573,,,,0,,,,,1
+WV-A,8.0,PRECISIONCRAFTSMAN,V036,M L Yeung,T P Yung,124.0,1081.0,,,,,,,,,,,2015-576,,,,0,,,,,1
+WV,6.0,MR GINGER,N307,O Doleuze,C Fownes,126.0,1193.0,,,,,,,,,,,2015-577,,,,0,,,,,1
+WV,,INNOVATIVE WINNER,T060,C Schofield,R Gibson,129.0,1086.0,,,,,,,,,,,2015-583,,,,0,,,,,1
+WV,,TRAVEL MASTER,P163,T H So,A Lee,114.0,1095.0,,,,,,,,,,,2015-583,,,,0,,,,,1
+PU,2.0,ORACLE,N115,J Moreira,D Cruz,130.0,1087.0,2.0,,,,,,,2.7,,,2015-593,,,,0,,,0.37037037037037035,,2
+WV,,HEARTS KEEPER,N360,H N Wong,D E Ferraris,125.0,1208.0,,,,,,,,,,,2015-594,,,,0,,,,,1
+WV,,SUPER YEAH YEAH,V098,M L Yeung,A Lee,123.0,1220.0,,,,,,,,,,,2015-606,,,,0,,,,,1
+PU,10.0,CRAIG'S FORTUNE,T020,T H So,D J Hall,117.0,1001.0,6.0,,5.0,12.0,,,,40.0,,,2015-618,,8.5,,0,,,0.025,,2
+TNP,6.0,CHEVALIER STAR,T167,Z Purton,J Moore,124.0,1231.0,2.0,,,,,,,6.1,,,2015-628,,,,0,,,0.1639344262295082,,2
+WV,,SANTA FE SUN,P210,O Doleuze,P O'Sullivan,129.0,1148.0,,,,,,,,,,,2015-647,,,,0,,,,,1
+WV,12.0,WIN ALONG,P003,H W Lai,K W Lui,116.0,1164.0,,,,,,,,,,,2015-639,,,,0,,,,,1
+WV,,EASY TOUCH,V269,K C Leung,C S Shum,118.0,1224.0,,,,,,,,,,,2015-643,,,,0,,,,,1
+WV,,HORSE APLENTY,M376,H N Wong,Y S Tsui,120.0,1115.0,,,,,,,,,,,2015-644,,,,0,,,,,1
+WV,,NONE OTHER,S349,C Y Ho,A S Cruz,122.0,1170.0,,,,,,,,,,,2015-645,,,,0,,,,,1
+WV-A,6.0,SO FAST,S419,M L Yeung,J Size,117.0,1089.0,,,,,,,,,,,2015-646,,,,0,,,,,1
+WV,,WHISTLE BLOWER,P308,K Teetan,P O'Sullivan,129.0,1195.0,,,,,,,,,,,2015-648,,,,0,,,,,1
+WV,,SUM WIN DRAGON,S148,---,A Lee,122.0,1115.0,,,,,,,,,,,2015-650,,,,0,,,,,1
+WV,8.0,STRATEGIC ARMY,V004,C Y Ho,C Fownes,123.0,1088.0,,,,,,,,,,,2015-651,,,,0,,,,,1
+PU,11.0,CHINA DELIGHT,N148,M L Yeung,K W Lui,115.0,1015.0,1.0,,12.0,12.0,12.0,,,18.0,,,2015-653,,12.0,,0,,,0.05555555555555555,,2
+WX,9.0,MIDNIGHT RATTLER,T371,C Schofield,J Moore,120.0,1126.0,,,,,,,,,,,2015-656,,,,0,,,,,1
+WV,6.0,BLIZZARD,S398,K Teetan,P F Yiu,113.0,1133.0,,,,,,,,,,,2015-660,,,,0,,,,,1
+WV,,GOOD CHOI LEE,S315,C K Tong,K W Lui,116.0,1187.0,,,,,,,,,,,2015-665,,,,0,,,,,1
+WV,,DIAMOND BIT,T153,---,Y S Tsui,126.0,,,,,,,,,,,,2015-670,,,,0,,,,,1
+WV-A,4.0,POSITIVE FORCE,V218,D Whyte,R Gibson,127.0,1306.0,,,,,,,,,,,2015-672,,,,0,,,,,1
+WV,9.0,MULTIVICTORY,P254,K C Ng,A S Cruz,117.0,,,,,,,,,,,,2015-675,,,,0,,,,,1
+WV,,LUCKY BALL,T130,N Callan,D J Hall,131.0,1032.0,,,,,,,,,,,2015-678,,,,0,,,,,1
+WX,,FOTOGENIC,S114,---,T P Yung,113.0,1100.0,,,,,,,,,,,2015-678,,,,0,,,,,1
+WV,,MIGHTY EQUUS,P112,H N Wong,P F Yiu,120.0,1185.0,,,,,,,,,,,2015-679,,,,0,,,,,1
+WV,,VICTORY MARVEL,T426,O Doleuze,C Fownes,126.0,,,,,,,,,,,,2015-688,,,,0,,,,,1
+WV,,SANTA FE SUN,P210,O Doleuze,P O'Sullivan,128.0,1169.0,,,,,,,,,,,2015-694,,,,0,,,,,1
+WV,,LUCKY YEAR,T245,J Moreira,C S Shum,127.0,,,,,,,,,,,,2015-705,,,,0,,,,,1
+WV,,BEAUTY PRINCE,T411,Z Purton,J Moore,122.0,,,,,,,,,,,,2015-703,,,,0,,,,,1
+WV,,HAPPY THREE,V162,H W Lai,D E Ferraris,116.0,1250.0,,,,,,,,,,,2015-710,,,,0,,,,,1
+WV-A,12.0,SPEEDY SANDY,P239,K K Chiong,K L Man,110.0,1186.0,,,,,,,,,,,2015-719,,,,0,,,,,1
+WV,9.0,REGENCY KING,N040,C Schofield,W Y So,117.0,1170.0,,,,,,,,,,,2015-720,,,,0,,,,,1
+WV,,GENTILIS,S011,K K Chiong,C H Yip,123.0,1064.0,,,,,,,,,,,2015-721,,,,0,,,,,1
+WV,,MULTIEXPRESS,P029,K C Ng,A S Cruz,128.0,1111.0,,,,,,,,,,,2015-721,,,,0,,,,,1
+PU,11.0,SIMPLY INVINCIBLE,V094,K C Leung,D J Hall,114.0,1058.0,12.0,,12.0,12.0,,,,13.0,,,2015-724,,12.0,,0,,,0.07692307692307693,,2
+WV,,LUCKY SCEPTER,N174,B Prebble,K W Lui,121.0,1068.0,,,,,,,,,,,2015-735,,,,0,,,,,1
+WV,,RUN FORREST,T176,K C Leung,C S Shum,114.0,1086.0,,,,,,,,,,,2015-735,,,,0,,,,,1
+WV,2.0,BEAUTY FLAME,S117,M Chadwick,A S Cruz,129.0,1168.0,,,,,,,,,,,2015-732,,,,0,,,,,1
+WV,5.0,DOMINEER,P366,O Doleuze,C Fownes,126.0,1170.0,,,,,,,,,,,2015-732,,,,0,,,,,1
+WV,10.0,JOYFUL PARK,S382,M L Yeung,T P Yung,114.0,1228.0,,,,,,,,,,,2015-733,,,,0,,,,,1
+WV,,GOLD TALENT,S113,O Bosson,A Lee,121.0,1132.0,,,,,,,,,,,2015-736,,,,0,,,,,1
+WV-A,6.0,MEISTERSTUECK,V165,K C Leung,T P Yung,123.0,1127.0,,,,,,,,,,,2015-736,,,,0,,,,,1
+WV,8.0,BRIGHT STAR,N387,K Teetan,T P Yung,119.0,1014.0,,,,,,,,,,,2015-738,,,,0,,,,,1
+WV-A,7.0,REAL FIT,P418,N Callan,A S Cruz,125.0,1038.0,,,,,,,,,,,2015-739,,,,0,,,,,1
+WV,,HAR HAR CHARMING,S440,K C Leung,T P Yung,115.0,1108.0,,,,,,,,,,,2015-740,,,,0,,,,,1
+WV,,PRESIDENTPARAMOUNT,S420,N Rawiller,C S Shum,128.0,1149.0,,,,,,,,,,,2015-742,,,,0,,,,,1
+WV,9.0,HAPPY COOPERATION,T392,K Teetan,T P Yung,120.0,1148.0,,,,,,,,,,,2015-742,,,,0,,,,,1
+WV,,WILLIE WAY,T281,K Teetan,P O'Sullivan,125.0,1116.0,,,,,,,,,,,2015-748,,,,0,,,,,1
+WV,,LANSBURY,T164,J Moreira,D J Hall,133.0,1134.0,,,,,,,,,,,2015-749,,,,0,,,,,1
+WV,,NAMJONG INVINCIBLE,V154,Z Purton,P O'Sullivan,126.0,1140.0,,,,,,,,,,,2015-749,,,,0,,,,,1
+WV,,HARBOUR NOVA,T432,K C Leung,P O'Sullivan,114.0,,,,,,,,,,,,2015-751,,,,0,,,,,1
+WV,5.0,FLYING FORCE,V014,O Doleuze,C H Yip,123.0,1059.0,,,,,,,,,,,2015-751,,,,0,,,,,1
+WV-A,3.0,UNICORN,T046,C Schofield,C H Yip,128.0,1069.0,,,,,,,,,,,2015-752,,,,0,,,,,1
+WV,,FAST BALL,V281,N Rawiller,A Schutz,133.0,,,,,,,,,,,,2015-763,,,,0,,,,,1
+WV,,FOODIE,S434,H W Lai,C S Shum,127.0,1076.0,,,,,,,,,,,2015-763,,,,0,,,,,1
+WV,,UNBEATABLE GUTS,S231,O Doleuze,L Ho,129.0,1087.0,,,,,,,,,,,2015-758,,,,0,,,,,1
+WV,,LUCKY CELEBRITY,S392,H N Wong,W Y So,114.0,1033.0,,,,,,,,,,,2015-759,,,,0,,,,,1
+WV,,DOYENI,T114,K C Ng,A S Cruz,114.0,1157.0,,,,,,,,,,,2015-760,,,,0,,,,,1
+WV,,PEACE ON EARTH,S254,H W Lai,L Ho,113.0,1085.0,,,,,,,,,,,2015-761,,,,0,,,,,1
+WV-A,5.0,MEDIC SWORDSMAN,P168,O Bosson,A T Millard,130.0,1175.0,,,,,,,,,,,2015-766,,,,0,,,,,1
+PU,2.0,BALTIC WARRIOR,S237,N Rawiller,C S Shum,132.0,1103.0,6.0,,11.0,12.0,,,,10.0,,,2015-771,,11.5,,0,,,0.1,,2
+WV,,DA VINCI,S360,K K Chiong,C S Shum,111.0,1278.0,,,,,,,,,,,2015-773,,,,0,,,,,1
+WV-A,10.0,BOTH LUCKY,T196,J Moreira,C Fownes,120.0,1120.0,,,,,,,,,,,2015-773,,,,0,,,,,1
+WV-A,8.0,ENCHANTING DIAMOND,S136,Z Purton,C W Chang,122.0,1027.0,,,,,,,,,,,2015-775,,,,0,,,,,1
+WV,8.0,JAEGER BOMB,P281,C K Tong,C Fownes,121.0,1049.0,,,,,,,,,,,2015-779,,,,0,,,,,1
+WV-A,11.0,OTOUTO,V074,K C Ng,D J Hall,112.0,1012.0,,,,,,,,,,,2015-780,,,,0,,,,,1
+WV-A,13.0,HARBOUR VICTORY,T016,C Y Ho,W Y So,114.0,1136.0,,,,,,,,,,,2016-004,,,,0,,,,,1
+UR,2.0,SUPER MAN,T213,K K Chiong,W Y So,126.0,1182.0,3.0,,4.0,6.0,6.0,,,3.3,,,2016-005,,5.333333333333333,,0,,,0.30303030303030304,,2
+WV,,GOLD TALENT,S113,H W Lai,A Lee,118.0,1133.0,,,,,,,,,,,2016-006,,,,0,,,,,1
+WV,,FORMULA GALORE,V011,Z Purton,C Fownes,133.0,1074.0,,,,,,,,,,,2016-011,,,,0,,,,,1
+WV-A,10.0,GLORY SUNSHINE,S313,D Whyte,W Y So,125.0,1100.0,,,,,,,,,,,2016-021,,,,0,,,,,1
+WV,,NOBLE DE BOY,T373,H N Wong,Y S Tsui,113.0,1017.0,,,,,,,,,,,2016-024,,,,0,,,,,1
+WX-A,3.0,CHEVALIER STAR,T167,Z Purton,J Moore,123.0,1237.0,,,,,,,,,,,2016-024,,,,0,,,,,1
+WV-A,3.0,SEA RUBY,S238,H N Wong,D Cruz,122.0,1165.0,,,,,,,,,,,2016-026,,,,0,,,,,1
+WX-A,5.0,MINT MASTER,V180,J Moreira,A T Millard,125.0,1075.0,,,,,,,,,,,2016-026,,,,0,,,,,1
+WV,,MANFUL STAR,V010,H W Lai,P F Yiu,118.0,,,,,,,,,,,,2016-030,,,,0,,,,,1
+UR,3.0,DIAMOND FRIENDS,S376,O Bosson,J Size,130.0,1050.0,1.0,,,,,,,5.7,,,2016-031,,,,0,,,0.17543859649122806,,2
+WX,,SIR JOHN,P344,---,W Y So,119.0,1144.0,,,,,,,,,,,2016-043,,,,0,,,,,1
+WV,,APACHE SPIRIT,T095,Z Purton,C Fownes,123.0,1076.0,,,,,,,,,,,2016-045,,,,0,,,,,1
+WV,,HEARTILY WINS,P424,H W Lai,D E Ferraris,119.0,1127.0,,,,,,,,,,,2016-047,,,,0,,,,,1
+WV,,INVINCIBLE DRAGON,V166,J Moreira,J Moore,120.0,1206.0,,,,,,,,,,,2016-056,,,,0,,,,,1
+WV,10.0,FORTUNE GIGGLES,S346,S Clipperton,Y S Tsui,117.0,1225.0,,,,,,,,,,,2016-048,,,,0,,,,,1
+WV-A,11.0,RESPECT,T359,J Moreira,J Moore,121.0,1146.0,,,,,,,,,,,2016-051,,,,0,,,,,1
+WX,2.0,VICTORIUS,N423,N Rawiller,Y S Tsui,133.0,1122.0,,,,,,,,,,,2016-058,,,,0,,,,,1
+WV-A,6.0,THE RAINBOW,V095,N Rawiller,Y S Tsui,125.0,1059.0,,,,,,,,,,,2016-059,,,,0,,,,,1
+DNF,10.0,AMAZINGLY,N384,C Schofield,D E Ferraris,115.0,1187.0,7.0,,7.0,8.0,8.0,10.0,,51.0,,,2016-062,,8.25,,0,,,0.0196078431372549,,2
+WV,,ALL GREAT FRIENDS,S279,H W Lai,K L Man,126.0,1058.0,,,,,,,,,,,2016-063,,,,0,,,,,1
+WV,,G-ONE UNION,V276,---,T P Yung,128.0,,,,,,,,,,,,2016-067,,,,0,,,,,1
+WV,,I'M IN CHARGE,S164,H N Wong,C Fownes,126.0,1060.0,,,,,,,,,,,2016-071,,,,0,,,,,1
+WV,,BABA MAMA,V214,K C Leung,L Ho,122.0,1106.0,,,,,,,,,,,2016-073,,,,0,,,,,1
+WX-A,8.0,GRACEFUL KINGDOM,P145,C Schofield,P F Yiu,128.0,1189.0,,,,,,,,,,,2016-080,,,,0,,,,,1
+WV,,PEACE ON EARTH,S254,B Prebble,L Ho,133.0,1088.0,,,,,,,,,,,2016-085,,,,0,,,,,1
+UR,9.0,SILVERFIELD,S106,T H So,T K Ng,120.0,1042.0,12.0,,,,,,,99.0,,,2016-089,,,,0,,,0.010101010101010102,,2
+WV,,IMPERIAL SEAL,T223,C Y Ho,C Fownes,115.0,1122.0,,,,,,,,,,,2016-107,,,,0,,,,,1
+WV-A,14.0,ROYAL SPIRIT,T257,M Chadwick,C W Chang,114.0,1038.0,,,,,,,,,,,2016-107,,,,0,,,,,1
+WV,,DYNAMIC VOYAGE,P066,H W Lai,L Ho,128.0,1140.0,,,,,,,,,,,2016-121,,,,0,,,,,1
+FE,9.0,CAGA FORCE,S160,K C Leung,C S Shum,116.0,1055.0,6.0,,2.0,4.0,,,,32.0,,,2016-125,,3.0,,0,,,0.03125,,2
+WV,,FLARING SPEED,V194,K K Chiong,J Size,108.0,1084.0,,,,,,,,,,,2016-128,,,,0,,,,,1
+WV,11.0,RAPPER DRAGON,V082,Z Purton,J Moore,122.0,1197.0,,,,,,,,,,,2016-129,,,,0,,,,,1
+WV,5.0,JUN HUO,S307,H W Lai,K W Lui,126.0,1174.0,,,,,,,,,,,2016-136,,,,0,,,,,1
+WV-A,9.0,JE PENSE,V354,O Doleuze,C W Chang,120.0,1146.0,,,,,,,,,,,2016-138,,,,0,,,,,1
+WV,,FRANCE VALOUR,S408,Z Purton,T P Yung,128.0,,,,,,,,,,,,2016-140,,,,0,,,,,1
+WV,,PHOTON WILLIE,S199,N Rawiller,P O'Sullivan,127.0,1118.0,,,,,,,,,,,2016-145,,,,0,,,,,1
+WV,,AUTUMN GOLD,P044,N Callan,D E Ferraris,126.0,1017.0,,,,,,,,,,,2016-154,,,,0,,,,,1
+UR,6.0,TOP ACE,T199,C Schofield,A T Millard,133.0,1148.0,14.0,,12.0,,,,,19.0,,,2016-154,,12.0,,0,,,0.05263157894736842,,2
+PU,13.0,GERONIMO MEADOW,N226,B Prebble,D J Hall,119.0,1053.0,9.0,,10.0,,,,,15.0,,,2016-154,,10.0,,0,,,0.06666666666666667,,2
+TNP,10.0,FIGHT HERO,T186,H W Lai,Y S Tsui,123.0,1151.0,14.0,,,,,,,43.0,,,2016-166,,,,0,,,0.023255813953488372,,2
+WV-A,10.0,ABLE TALENT,S446,M Chadwick,T K Ng,113.0,1032.0,,,,,,,,,,,2016-168,,,,0,,,,,1
+WV,,DARING FIT,V398,M Chadwick,A S Cruz,123.0,1230.0,,,,,,,,,,,2016-172,,,,0,,,,,1
+FE,4.0,DASHING KING,T297,H N Wong,Y S Tsui,124.0,1110.0,8.0,,4.0,4.0,4.0,6.0,,31.0,,,2016-173,,4.5,,0,,,0.03225806451612903,,2
+UR,7.0,MR PELE,V051,U Rispoli,R Gibson,129.0,1059.0,3.0,,11.0,11.0,11.0,11.0,,68.0,,,2016-173,,11.0,,0,,,0.014705882352941176,,2
+WV,6.0,GLAMOROUS RYDER,S007,N Rawiller,P O'Sullivan,123.0,1076.0,,,,,,,,,,,2016-176,,,,0,,,,,1
+WV,,BEST HOPE,S102,Z Purton,P O'Sullivan,121.0,1120.0,,,,,,,,,,,2016-180,,,,0,,,,,1
+WV,,HROVAT,V299,B Prebble,C Fownes,120.0,1043.0,,,,,,,,,,,2016-182,,,,0,,,,,1
+WV,,QUANTUM DASH,V097,O Bosson,P O'Sullivan,127.0,1081.0,,,,,,,,,,,2016-188,,,,0,,,,,1
+WV,2.0,BEST TANGO,S121,S Clipperton,W Y So,128.0,1074.0,,,,,,,,,,,2016-190,,,,0,,,,,1
+WV,9.0,PRINCE FALCON,T144,S de Sousa,J Moore,117.0,1045.0,,,,,,,,,,,2016-190,,,,0,,,,,1
+WV,,MASTER CERAMIBO,V113,O Doleuze,C S Shum,133.0,1158.0,,,,,,,,,,,2016-191,,,,0,,,,,1
+WV,11.0,A BEAUTIFUL,T421,S de Sousa,W Y So,115.0,1074.0,,,,,,,,,,,2016-191,,,,0,,,,,1
+WV,11.0,RAGING BULL,S370,S de Sousa,J Size,114.0,1132.0,,,,,,,,,,,2016-193,,,,0,,,,,1
+WV,,WHITE MAGIC,V111,C Schofield,J Moore,117.0,1054.0,,,,,,,,,,,2016-202,,,,0,,,,,1
+WV,,MISSION POSSIBLE,V043,T H So,C S Shum,113.0,987.0,,,,,,,,,,,2016-209,,,,0,,,,,1
+WV,,GIANT STARS,T218,D Whyte,K W Lui,122.0,979.0,,,,,,,,,,,2016-211,,,,0,,,,,1
+WV,,HARBOUR NOVA,T432,C Schofield,P O'Sullivan,117.0,1174.0,,,,,,,,,,,2016-221,,,,0,,,,,1
+WV,,SUPER TURBO,V310,K Teetan,D J Hall,122.0,,,,,,,,,,,,2016-222,,,,0,,,,,1
+WV,,LITTLE GIANT,V342,Z Purton,D J Hall,127.0,,,,,,,,,,,,2016-215,,,,0,,,,,1
+WV-A,7.0,RESPECT,T359,J Moreira,J Moore,123.0,1147.0,,,,,,,,,,,2016-216,,,,0,,,,,1
+WV,,PREMIUM CHAMPION,T187,---,C Fownes,123.0,1096.0,,,,,,,,,,,2016-220,,,,0,,,,,1
+WV,,YEUNG SING,P001,K Teetan,K W Lui,128.0,1117.0,,,,,,,,,,,2016-224,,,,0,,,,,1
+WV-A,13.0,SOARING WYVERN,T278,K Teetan,D J Hall,116.0,1099.0,,,,,,,,,,,2016-237,,,,0,,,,,1
+WV,5.0,ARM RUNDA,V248,C Y Ho,J Size,125.0,1175.0,,,,,,,,,,,2016-246,,,,0,,,,,1
+WV-A,4.0,NITRO EXPRESS,T353,G Lerena,D E Ferraris,123.0,1159.0,,,,,,,,,,,2016-248,,,,0,,,,,1
+WV,,NASSA,A119,K Teetan,A T Millard,125.0,1110.0,,,,,,,,,,,2016-259,,,,0,,,,,1
+WV,13.0,PURE SENSATION,A607,C Soumillon,C Clement,126.0,1207.0,,,,,,,,,,,2016-254,,,,0,,,,,1
+WV-A,8.0,BORN IN CHINA,T103,D Whyte,K W Lui,121.0,1066.0,,,,,,,,,,,2016-255,,,,0,,,,,1
+PU,2.0,TOWERING STORM,M401,O Murphy,P F Yiu,133.0,1087.0,8.0,,9.0,10.0,10.0,9.0,,9.8,,,2016-260,,9.5,,0,,,0.1020408163265306,,2
+WV,3.0,GAINFULJET,V283,K C Leung,A S Cruz,130.0,1200.0,,,,,,,,,,,2016-261,,,,0,,,,,1
+WV-A,13.0,EMPIRE OF MONGOLIA,V317,A Badel,C S Shum,115.0,1046.0,,,,,,,,,,,2016-269,,,,0,,,,,1
+WV,,CITY WINNER,V311,C Y Ho,Y S Tsui,131.0,981.0,,,,,,,,,,,2016-274,,,,0,,,,,1
+WV,,REDWOOD BABY,P358,O Murphy,C S Shum,129.0,1032.0,,,,,,,,,,,2016-283,,,,0,,,,,1
+WV,,BLOCKER DEE,T374,Z Purton,C Fownes,127.0,,,,,,,,,,,,2016-285,,,,0,,,,,1
+WV,,SUPERNATURAL,V063,J Moreira,A S Cruz,132.0,,,,,,,,,,,,2016-287,,,,0,,,,,1
+WV,,ENCHANTED FEELING,V421,N Juglall,D E Ferraris,126.0,1100.0,,,,,,,,,,,2016-289,,,,0,,,,,1
+PU,4.0,ROYAL SPIRIT,T257,O Doleuze,C W Chang,131.0,1039.0,8.0,,12.0,,,,,14.0,,,2016-299,,12.0,,0,,,0.07142857142857142,,2
+WV,,SNOW SLIDER,P438,K K Chiong,P F Yiu,127.0,1150.0,,,,,,,,,,,2016-303,,,,0,,,,,1
+WV,7.0,MR BOGART,V253,S Clipperton,J Moore,116.0,,,,,,,,,,,,2016-304,,,,0,,,,,1
+WV,,CHOICE TREASURE,N436,C Y Ho,C H Yip,115.0,1143.0,,,,,,,,,,,2016-305,,,,0,,,,,1
+WV,,WORLD CITY,S019,M L Yeung,T P Yung,116.0,1296.0,,,,,,,,,,,2016-309,,,,0,,,,,1
+WV,,ROYAL PARTNER,N394,B Prebble,C Fownes,133.0,1069.0,,,,,,,,,,,2016-311,,,,0,,,,,1
+WV,,LOTUS STRIKES BACK,T145,S Clipperton,J Moore,122.0,,,,,,,,,,,,2016-312,,,,0,,,,,1
+WV,,HAPPY CHEERS,V297,---,C Fownes,121.0,,,,,,,,,,,,2016-321,,,,0,,,,,1
+WV,2.0,SUNNY WAY,V176,S Clipperton,J Moore,131.0,1050.0,,,,,,,,,,,2016-321,,,,0,,,,,1
+WV,,BORNTOACHIEVE,T313,---,Y S Tsui,132.0,1118.0,,,,,,,,,,,2016-323,,,,0,,,,,1
+WV-A,3.0,EXCEL ONESELF,P287,Z Purton,Y S Tsui,132.0,1149.0,,,,,,,,,,,2016-327,,,,0,,,,,1
+WV,,HAPPY AND HEALTHY,T056,N Callan,D J Hall,126.0,1088.0,,,,,,,,,,,2016-329,,,,0,,,,,1
+WV,,NO MONEY NO TALK,S404,K C Ng,D J Hall,118.0,1124.0,,,,,,,,,,,2016-331,,,,0,,,,,1
+PU,9.0,SO CAFFE,S258,J Moreira,C Fownes,123.0,1127.0,9.0,,9.0,12.0,,,,4.2,,,2016-332,,10.5,,0,,,0.23809523809523808,,2
+WV-A,12.0,HAPPY YEAH YEAH,M085,M L Yeung,A Lee,113.0,1192.0,,,,,,,,,,,2016-333,,,,0,,,,,1
+WV-A,6.0,STRIKING STAR,V015,M L Yeung,A Lee,125.0,1160.0,,,,,,,,,,,2016-334,,,,0,,,,,1
+WV,,TRILLION TREASURE,P156,C Schofield,A T Millard,131.0,,,,,,,,,,,,2016-348,,,,0,,,,,1
+WV,8.0,WHO ELSE BUT YOU,T341,A Badel,P O'Sullivan,120.0,1088.0,,,,,,,,,,,2016-351,,,,0,,,,,1
+WV,,PRINCE HARMONY,V012,S de Sousa,W Y So,122.0,1140.0,,,,,,,,,,,2016-352,,,,0,,,,,1
+WV,,DOUBLE DOWN,V384,O Murphy,W Y So,122.0,,,,,,,,,,,,2016-355,,,,0,,,,,1
+WV,,INFINITY ENDEAVOUR,A030,J Moreira,J Size,126.0,,,,,,,,,,,,2016-356,,,,0,,,,,1
+UR,3.0,A FAST ONE,S424,D Whyte,D E Ferraris,131.0,1110.0,9.0,,,,,,,24.0,,,2016-362,,,,0,,,0.041666666666666664,,2
+WV,,SAFARI MAGIC,N166,K Teetan,Y S Tsui,127.0,1133.0,,,,,,,,,,,2016-363,,,,0,,,,,1
+WV,,BEAUTY WAY,A159,Z Purton,A S Cruz,133.0,1184.0,,,,,,,,,,,2016-381,,,,0,,,,,1
+WV,,GLAMOROUS RYDER,S007,C Schofield,D E Ferraris,122.0,1095.0,,,,,,,,,,,2016-383,,,,0,,,,,1
+WV-A,7.0,GLORIOUS PARTNERS,A089,T H So,D J Hall,121.0,1109.0,,,,,,,,,,,2016-417,,,,0,,,,,1
+WV,,CHOICE EXCHEQUER,P088,U Rispoli,C H Yip,133.0,1216.0,,,,,,,,,,,2016-409,,,,0,,,,,1
+UR,11.0,MY FOLKS,T323,D Whyte,C W Chang,124.0,1173.0,7.0,,,,,,,9.2,,,2016-409,,,,0,,,0.10869565217391305,,2
+WV-A,7.0,REGENCY HONEY,A059,M Chadwick,A S Cruz,125.0,1037.0,,,,,,,,,,,2016-410,,,,0,,,,,1
+WV,,GOODHEART SUCCESS,S162,O Doleuze,C W Chang,132.0,1102.0,,,,,,,,,,,2016-420,,,,0,,,,,1
+WV,,MR PELE,V051,---,R Gibson,116.0,1065.0,,,,,,,,,,,2016-420,,,,0,,,,,1
+WV,3.0,BORN IN CHINA,T103,D Whyte,K W Lui,125.0,1065.0,,,,,,,,,,,2016-423,,,,0,,,,,1
+WV,,AMAZING RACE,V350,---,C Fownes,121.0,1137.0,,,,,,,,,,,2016-435,,,,0,,,,,1
+WV,,LUCKY EVER,T293,G Schofield,C S Shum,133.0,1172.0,,,,,,,,,,,2016-434,,,,0,,,,,1
+WV,,THOR THE GREATEST,P396,---,T P Yung,119.0,,,,,,,,,,,,2016-448,,,,0,,,,,1
+WV-A,14.0,SMART BOY,V076,M L Yeung,T P Yung,113.0,1161.0,,,,,,,,,,,2016-448,,,,0,,,,,1
+WV,,PEARL WIN,P085,C Schofield,A T Millard,120.0,1071.0,,,,,,,,,,,2016-449,,,,0,,,,,1
+WX,,RICHCITY FORTUNE,V088,T Berry,J Moore,119.0,1165.0,,,,,,,,,,,2016-449,,,,0,,,,,1
+PU,6.0,FLAME HERO,P294,K C Leung,L Ho,126.0,1148.0,2.0,,5.0,6.0,7.0,,,46.0,,,2016-450,,6.0,,0,,,0.021739130434782608,,2
+WV,,RESPECT,T359,K C Leung,J Moore,125.0,,,,,,,,,,,,2016-458,,,,0,,,,,1
+WV-A,10.0,PERPETUAL TREASURE,S191,J Moreira,T P Yung,119.0,1149.0,,,,,,,,,,,2016-461,,,,0,,,,,1
+WV,,VICTORY MUSIC,V308,---,J Moore,121.0,1114.0,,,,,,,,,,,2016-467,,,,0,,,,,1
+WV,3.0,IMPERIAL SEAL,T223,J Moreira,C Fownes,132.0,1106.0,,,,,,,,,,,2016-475,,,,0,,,,,1
+WV,5.0,KIROV,S277,S Clipperton,D J Hall,122.0,,,,,,,,,,,,2016-476,,,,0,,,,,1
+WV,,HALL OF FAME,V309,Z Purton,J Moore,124.0,1162.0,,,,,,,,,,,2016-483,,,,0,,,,,1
+UR,9.0,PENNY LANE,P021,K Teetan,A T Millard,125.0,1185.0,5.0,,5.0,6.0,8.0,,,7.3,,,2016-484,,6.333333333333333,,0,,,0.136986301369863,,2
+WV,7.0,BEST REWARD,V189,S Clipperton,W Y So,120.0,1078.0,,,,,,,,,,,2016-485,,,,0,,,,,1
+WV,14.0,CALIFORNIA JOY,T406,M Chadwick,A S Cruz,118.0,1176.0,,,,,,,,,,,2016-488,,,,0,,,,,1
+TNP,11.0,STARLOT,V367,D Whyte,R Gibson,118.0,1159.0,11.0,,,,,,,27.0,,,2016-493,,,,0,,,0.037037037037037035,,2
+WV-A,9.0,SUPERNATURAL,V063,N Callan,A S Cruz,124.0,1056.0,,,,,,,,,,,2016-500,,,,0,,,,,1
+WV,1.0,ABLE FRIEND,P303,S Clipperton,J Moore,133.0,,,,,,,,,,,,2016-501,,,,0,,,,,1
+WV,4.0,GIANT TREASURE,T148,G Mosse,A S Cruz,124.0,1211.0,,,,,,,,,,,2016-501,,,,0,,,,,1
+WV,,LUCKY KINGDOM,V420,M Chadwick,A S Cruz,122.0,1231.0,,,,,,,,,,,2016-502,,,,0,,,,,1
+WV,,VERY RICH MAN,V286,U Rispoli,T K Ng,133.0,1062.0,,,,,,,,,,,2016-510,,,,0,,,,,1
+PU,8.0,SUPER SIXTEEN,V327,J Moreira,A T Millard,122.0,1061.0,3.0,,10.0,11.0,,,,3.3,,,2016-526,,10.5,,0,,,0.30303030303030304,,2
+WV-A,9.0,GENERAL IRON,P429,M F Poon,D E Ferraris,111.0,1179.0,,,,,,,,,,,2016-523,,,,0,,,,,1
+WV,,LAMAROSA,V093,Z Purton,P O'Sullivan,131.0,1209.0,,,,,,,,,,,2016-534,,,,0,,,,,1
+WV,,GOOD CHOI LEE,S315,H N Wong,K W Lui,120.0,1161.0,,,,,,,,,,,2016-540,,,,0,,,,,1
+WV,,PLANET STAR,A049,Z Purton,P O'Sullivan,126.0,,,,,,,,,,,,2016-540,,,,0,,,,,1
+WV,,HAY GO LUCKY,T023,K Teetan,K W Lui,133.0,1102.0,,,,,,,,,,,2016-545,,,,0,,,,,1
+WV,1.0,BALAY BALAY,V247,H T Mo,P F Yiu,123.0,,,,,,,,,,,,2016-547,,,,0,,,,,1
+PU,2.0,SILLY BUDDIES,S054,K K Chiong,C W Chang,125.0,1094.0,3.0,,5.0,8.0,12.0,,,19.0,,,2016-547,,8.333333333333334,,0,,,0.05263157894736842,,2
+WV,,JOYFUL MOMENTS,T134,Z Purton,R Gibson,125.0,1117.0,,,,,,,,,,,2016-550,,,,0,,,,,1
+WV,,AGILITY HERO,T414,B Prebble,L Ho,126.0,1107.0,,,,,,,,,,,2016-556,,,,0,,,,,1
+WV,,ARGENTUM,T201,T H So,D J Hall,130.0,,,,,,,,,,,,2016-558,,,,0,,,,,1
+WV-A,10.0,LIMITLESS,A115,C Schofield,L Ho,123.0,1079.0,,,,,,,,,,,2016-560,,,,0,,,,,1
+WV,,GOLDEN CHOPSTICKS,P120,H W Lai,A Lee,125.0,1176.0,,,,,,,,,,,2016-564,,,,0,,,,,1
+WV,,SMART DELIGHT,S402,U Rispoli,C Fownes,130.0,1131.0,,,,,,,,,,,2016-566,,,,0,,,,,1
+WV,,SANTA FE SUN,P210,S Clipperton,P O'Sullivan,120.0,1184.0,,,,,,,,,,,2016-570,,,,0,,,,,1
+WV,,SMART DRAGON,A156,M Chadwick,A T Millard,113.0,1073.0,,,,,,,,,,,2016-570,,,,0,,,,,1
+UR,2.0,NOBLE DE BOY,T373,K Teetan,Y S Tsui,133.0,1042.0,1.0,,7.0,,,,,23.0,,,2016-574,,7.0,,0,,,0.043478260869565216,,2
+FE,4.0,MR ORIOLE,A056,N Rawiller,A T Millard,127.0,1083.0,3.0,,3.0,,,,,4.3,,,2016-574,,3.0,,0,,,0.23255813953488372,,2
+UR,11.0,CLEVER SPIRIT,T333,C Y Ho,C Fownes,114.0,1158.0,7.0,,12.0,10.0,,,,15.0,,,2016-574,,11.0,,0,,,0.06666666666666667,,2
+WV,,ROMAN IMPERO,V371,D Whyte,C H Yip,131.0,1100.0,,,,,,,,,,,2016-575,,,,0,,,,,1
+UR,14.0,UNBEATABLE GUTS,S231,H T Mo,L Ho,106.0,1099.0,7.0,,,,,,,16.0,,,2016-575,,,,0,,,0.0625,,2
+WV,4.0,SWISS WARRIOR,A042,Z Purton,Y S Tsui,127.0,,,,,,,,,,,,2016-586,,,,0,,,,,1
+WV,,GENEROUS HEART,V394,J Moreira,C H Yip,119.0,1070.0,,,,,,,,,,,2016-587,,,,0,,,,,1
+WV,,SUPER SPRINTER,V105,H T Mo,C S Shum,112.0,1038.0,,,,,,,,,,,2016-587,,,,0,,,,,1
+WV,1.0,INVINCIBLE DRAGON,V166,S Clipperton,J Moore,133.0,,,,,,,,,,,,2016-593,,,,0,,,,,1
+WV,,JETWINGS,T124,D Whyte,R Gibson,132.0,1194.0,,,,,,,,,,,2016-606,,,,0,,,,,1
+PU,4.0,CHARITY JOY,P278,H T Mo,C S Shum,118.0,1137.0,2.0,,8.0,,,,,7.6,,,2016-606,,8.0,,0,,,0.13157894736842105,,2
+WV,,HASTILY FEET,T259,Z Purton,W Y So,130.0,1119.0,,,,,,,,,,,2016-607,,,,0,,,,,1
+WV,,PRIMERO,A094,M F Poon,J Moore,122.0,1082.0,,,,,,,,,,,2016-615,,,,0,,,,,1
+WV,,SUPERNATURAL,V063,M L Yeung,A S Cruz,118.0,1073.0,,,,,,,,,,,2016-625,,,,0,,,,,1
+WV-A,12.0,YOU KNOW WHO,V386,U Rispoli,P F Yiu,122.0,1032.0,,,,,,,,,,,2016-627,,,,0,,,,,1
+PU,4.0,RAPPER DRAGON,V082,J Moreira,J Moore,126.0,1169.0,5.0,,6.0,7.0,,,,1.4,,,2016-631,,6.5,,0,,,0.7142857142857143,,2
+WV,1.0,AEROVELOCITY,P069,Z Purton,P O'Sullivan,126.0,1189.0,,,,,,,,,,,2016-632,,,,0,,,,,1
+WV,11.0,DUNDONNELL,S110,C Y Ho,C Fownes,126.0,,,,,,,,,,,,2016-632,,,,0,,,,,1
+WV,,YOUNG RANGER,S435,H T Mo,C S Shum,114.0,1175.0,,,,,,,,,,,2016-638,,,,0,,,,,1
+WV,,FIONN'S CITY,V049,N Callan,C S Shum,127.0,1024.0,,,,,,,,,,,2016-647,,,,0,,,,,1
+WV,,ST YAZIN,N409,W M Lai,T K Ng,114.0,1074.0,,,,,,,,,,,2016-647,,,,0,,,,,1
+WV,11.0,HAPPY CHEERS,V297,C Y Ho,C Fownes,118.0,1093.0,,,,,,,,,,,2016-651,,,,0,,,,,1
+UR,7.0,NO MONEY NO TALK,S404,H N Wong,D J Hall,112.0,1148.0,3.0,,,,,,,11.0,,,2016-677,,,,0,,,0.09090909090909091,,2
+WV,5.0,DR WIN WIN,A154,C Y Ho,C Fownes,125.0,1031.0,,,,,,,,,,,2016-682,,,,0,,,,,1
+WV,5.0,SANTA FE SUN,P210,N Callan,P O'Sullivan,125.0,1171.0,,,,,,,,,,,2016-683,,,,0,,,,,1
+WV,,BORN DRAGON,V009,K Teetan,C Fownes,124.0,1000.0,,,,,,,,,,,2016-693,,,,0,,,,,1
+WV,10.0,MEGA TREASURE,A237,M L Yeung,A Lee,119.0,1037.0,,,,,,,,,,,2016-694,,,,0,,,,,1
+WV,,BRILLIANT MONKEYS,S283,W M Lai,C W Chang,126.0,1146.0,,,,,,,,,,,2016-699,,,,0,,,,,1
+WV,,THUNDER DASH,T133,C Schofield,D Cruz,119.0,1045.0,,,,,,,,,,,2016-699,,,,0,,,,,1
+WV,8.0,BEAUTY WAY,A159,S Clipperton,A S Cruz,116.0,1196.0,,,,,,,,,,,2016-701,,,,0,,,,,1
+WV,,SHINING CHAMPION,S305,C Schofield,R Gibson,123.0,1098.0,,,,,,,,,,,2016-707,,,,0,,,,,1
+WV-A,1.0,MY LITTLE FRIEND,S010,O Doleuze,T P Yung,133.0,1220.0,,,,,,,,,,,2016-714,,,,0,,,,,1
+UR,6.0,MOLLY'S JADE STAR,T216,C Schofield,P F Yiu,123.0,1163.0,1.0,,6.0,4.0,,,,11.0,,,2016-714,,5.0,,0,,,0.09090909090909091,,2
+WV,,AIMING HIGH,V206,K C Leung,T P Yung,129.0,1161.0,,,,,,,,,,,2016-715,,,,0,,,,,1
+WV,,MASSIVE MILLENNIUM,T381,H W Lai,D E Ferraris,115.0,,,,,,,,,,,,2016-717,,,,0,,,,,1
+WV-A,10.0,GRADE ONE,A010,S Clipperton,P O'Sullivan,118.0,1167.0,,,,,,,,,,,2016-719,,,,0,,,,,1
+WV,6.0,HAPPY BAO BEI,S172,H N Wong,Y S Tsui,114.0,1153.0,,,,,,,,,,,2016-720,,,,0,,,,,1
+UR,8.0,MR POTENTIAL,V270,T H So,C H Yip,124.0,1056.0,12.0,,13.0,,,,,29.0,,,2016-723,,13.0,,0,,,0.034482758620689655,,2
+WV,10.0,GREEN ENERGY,A095,N Callan,L Ho,125.0,,,,,,,,,,,,2016-723,,,,0,,,,,1
+FE,13.0,VICTORY DAY,V079,M L Yeung,A Lee,116.0,1144.0,3.0,,1.0,,,,,13.0,,,2016-723,,1.0,,0,,,0.07692307692307693,,2
+WV,1.0,A SHIN HOOF,A181,H T Mo,W Y So,122.0,981.0,,,,,,,,,,,2016-733,,,,0,,,,,1
+WV,,SEA JADE,V307,M F Poon,J Moore,123.0,1195.0,,,,,,,,,,,2016-742,,,,0,,,,,1
+WV,,BEAUTY FLARE,V240,N Callan,A S Cruz,133.0,1044.0,,,,,,,,,,,2016-736,,,,0,,,,,1
+WV,2.0,TRAVEL FIRST,T098,U Rispoli,C H Yip,132.0,1199.0,,,,,,,,,,,2016-739,,,,0,,,,,1
+WV,3.0,ALL YOU WISH,P031,D Whyte,C H Yip,121.0,1179.0,,,,,,,,,,,2016-741,,,,0,,,,,1
+PU,9.0,WIN FOR CHARITY,V244,C Murray,K W Lui,120.0,946.0,7.0,,12.0,,,,,26.0,,,2016-748,,12.0,,0,,,0.038461538461538464,,2
+WV,,DIEGO KOSTA,T357,U Rispoli,J Size,132.0,1143.0,,,,,,,,,,,2016-749,,,,0,,,,,1
+WV,,HELLA HEDGE,P355,H T Mo,K W Lui,122.0,1088.0,,,,,,,,,,,2016-749,,,,0,,,,,1
+WV,,GOLDEN SLEEP,T117,H T Mo,C H Yip,114.0,1157.0,,,,,,,,,,,2016-750,,,,0,,,,,1
+WV,,GREEN CARD,V126,B Prebble,J Moore,128.0,1136.0,,,,,,,,,,,2016-760,,,,0,,,,,1
+WV,6.0,ANTICIPATION,T198,K Teetan,A S Cruz,113.0,1146.0,,,,,,,,,,,2016-753,,,,0,,,,,1
+WV-A,14.0,GIOVANNI BATTISTA,A227,H W Lai,Y S Tsui,117.0,1041.0,,,,,,,,,,,2016-754,,,,0,,,,,1
+WV-A,5.0,WHAT ELSE BUT YOU,A136,J Moreira,J Size,121.0,1125.0,,,,,,,,,,,2016-759,,,,0,,,,,1
+WV,,ADMIRABLE,V314,C Schofield,D J Hall,121.0,,,,,,,,,,,,2016-762,,,,0,,,,,1
+WV,,CITY WINNER,V311,C Y Ho,Y S Tsui,117.0,954.0,,,,,,,,,,,2016-763,,,,0,,,,,1
+WV-A,11.0,LEOWL,S295,H N Wong,P F Yiu,113.0,1087.0,,,,,,,,,,,2016-763,,,,0,,,,,1
+WV,,SUPER FLUKE,T382,C Schofield,C H Yip,119.0,1112.0,,,,,,,,,,,2016-768,,,,0,,,,,1
+WV,,HAIR TRIGGER,A215,B Prebble,J Moore,124.0,1093.0,,,,,,,,,,,2016-778,,,,0,,,,,1
+WV-A,7.0,LEAN JOURNEY,S389,B Prebble,C H Yip,125.0,1067.0,,,,,,,,,,,2016-770,,,,0,,,,,1
+WV,3.0,TRAVEL FIRST,T098,H N Wong,C H Yip,123.0,1216.0,,,,,,,,,,,2016-776,,,,0,,,,,1
+WV,,RADIANT BUNNY,S418,N Callan,C H Yip,122.0,1116.0,,,,,,,,,,,2016-788,,,,0,,,,,1
+WV,,WINFULL PATROL,P063,C Y Ho,R Gibson,118.0,1245.0,,,,,,,,,,,2016-783,,,,0,,,,,1
+WV,8.0,DYNAMISM,T188,C Murray,D E Ferraris,120.0,1155.0,,,,,,,,,,,2016-787,,,,0,,,,,1
+WV,,TRAVEL COMFORTS,T209,M L Yeung,D E Ferraris,131.0,,,,,,,,,,,,2016-793,,,,0,,,,,1
+WV,,DYNAMIC VOYAGE,P066,---,L Ho,124.0,1141.0,,,,,,,,,,,2016-797,,,,0,,,,,1
+WV,,NUCLEAR POWER,A244,M F Poon,D J Hall,117.0,1066.0,,,,,,,,,,,2016-806,,,,0,,,,,1
+WV,,HALL OF FAME,V309,N Callan,J Moore,128.0,1148.0,,,,,,,,,,,2016-798,,,,0,,,,,1
+WX-A,13.0,STORM KID,S338,K C Ng,D Cruz,110.0,1155.0,,,,,,,,,,,2016-798,,,,0,,,,,1
+WV,,AIMING HIGH,V206,C Schofield,T P Yung,131.0,1176.0,,,,,,,,,,,2016-799,,,,0,,,,,1
+WV,,VERY RICH MAN,V286,W M Lai,T K Ng,133.0,1048.0,,,,,,,,,,,2016-799,,,,0,,,,,1
+WV,,SMART BOY,V076,Z Purton,T P Yung,133.0,,,,,,,,,,,,2016-800,,,,0,,,,,1
+WV-A,2.0,HAPPY AND HEALTHY,T056,M F Poon,D J Hall,123.0,1098.0,,,,,,,,,,,2016-802,,,,0,,,,,1
+WV,,ISHVARA,S015,C Murray,T P Yung,128.0,1080.0,,,,,,,,,,,2016-803,,,,0,,,,,1
+WV,,WINSTON'S LAD,T348,N Callan,K W Lui,127.0,,,,,,,,,,,,2016-805,,,,0,,,,,1
+UR,13.0,HEHA BOY,A232,H N Wong,Y S Tsui,113.0,1040.0,12.0,,,,,,,99.0,,,2016-805,,,,0,,,0.010101010101010102,,2

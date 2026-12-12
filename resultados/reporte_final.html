@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Reporte de Analisis de Datos - Carreras de Caballos</title>
+<style>
+    body {
+        font-family: "Segoe UI", Arial, sans-serif;
+        color: #1f2937;
+        background-color: #f3f4f6;
+        margin: 0;
+        padding: 24px;
+        line-height: 1.6;
+    }
+    .contenedor {
+        max-width: 1080px;
+        margin: 0 auto;
+        background: #ffffff;
+        padding: 36px 44px;
+        border-radius: 10px;
+        box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+    }
+    header {
+        border-bottom: 3px solid #1e3a8a;
+        padding-bottom: 16px;
+        margin-bottom: 28px;
+    }
+    h1 {
+        margin: 0 0 6px 0;
+        color: #1e3a8a;
+        font-size: 26px;
+    }
+    .subtitulo {
+        color: #4b5563;
+        font-size: 14px;
+        margin: 0;
+    }
+    .kpis {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 14px;
+        margin-bottom: 30px;
+    }
+    .kpi-card {
+        background: #f8fafc;
+        border: 1px solid #e2e8f0;
+        border-left: 4px solid #2563eb;
+        border-radius: 6px;
+        padding: 14px 16px;
+    }
+    .kpi-titulo {
+        font-size: 12px;
+        text-transform: uppercase;
+        color: #64748b;
+        margin-bottom: 4px;
+    }
+    .kpi-valor {
+        font-size: 20px;
+        font-weight: 700;
+        color: #0f172a;
+    }
+    h2 {
+        color: #1e3a8a;
+        border-bottom: 1px solid #e5e7eb;
+        padding-bottom: 6px;
+        margin-top: 34px;
+        font-size: 20px;
+    }
+    .bloque-hallazgo {
+        background: #f9fafb;
+        border: 1px solid #e5e7eb;
+        border-radius: 8px;
+        padding: 18px 22px;
+        margin-bottom: 20px;
+    }
+    .bloque-hallazgo p {
+        margin: 8px 0;
+    }
+    .etiqueta {
+        font-weight: 700;
+        color: #111827;
+    }
+    .galeria {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 18px;
+        margin: 18px 0;
+    }
+    .figura {
+        text-align: center;
+        background: #ffffff;
+        border: 1px solid #e5e7eb;
+        border-radius: 8px;
+        padding: 12px;
+    }
+    .figura img {
+        max-width: 100%;
+        height: auto;
+        border-radius: 4px;
+    }
+    .pie-figura {
+        font-size: 12.5px;
+        color: #4b5563;
+        margin-top: 8px;
+    }
+    table.tabla-datos {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 14px 0 24px 0;
+        font-size: 13px;
+    }
+    table.tabla-datos th {
+        background-color: #1e3a8a;
+        color: #ffffff;
+        text-align: left;
+        padding: 9px 10px;
+    }
+    table.tabla-datos td {
+        padding: 8px 10px;
+        border-bottom: 1px solid #e5e7eb;
+    }
+    table.tabla-datos tr:nth-child(even) {
+        background-color: #f8fafc;
+    }
+    .cierre {
+        background: #eff6ff;
+        border-left: 4px solid #1d4ed8;
+        padding: 16px 20px;
+        border-radius: 6px;
+        margin-top: 28px;
+    }
+    @media print {
+        body { background: #ffffff; padding: 0; }
+        .contenedor { box-shadow: none; padding: 0; }
+    }
+</style>
+</head>
+<body>
+<div class="contenedor">
+    <header>
+        <h1>Analisis de Rendimiento y Eficiencia de Mercado en Carreras de Caballos</h1>
+        <p class="subtitulo">Proyecto de Ciencia de Datos | Pipeline Modular de Exploracion, Limpieza, Estadistica y Visualizacion</p>
+    </header>
+
+    <div class="kpis">
+        <div class="kpi-card">
+            <div class="kpi-titulo">Registros Procesados</div>
+            <div class="kpi-valor">30,189</div>
+        </div>
+        <div class="kpi-card">
+            <div class="kpi-titulo">Carreras Unicas</div>
+            <div class="kpi-valor">2,367</div>
+        </div>
+        <div class="kpi-card">
+            <div class="kpi-titulo">Punto de Equilibrio</div>
+            <div class="kpi-valor">1.000</div>
+        </div>
+        <div class="kpi-card">
+            <div class="kpi-titulo">Filtro Minimo H1</div>
+            <div class="kpi-valor">&gt;= 100 entradas</div>
+        </div>
+    </div>
+
+    <h2>1. Introduccion y Metodologia</h2>
+    <p>
+        Este estudio evalua la relacion entre efectividad deportiva (tasa de victoria o <em>win rate</em>) y rentabilidad financiera
+        (retorno plano promedio por unidad apostada a ganador, donde <strong>1.0</strong> representa el punto de equilibrio).
+        El flujo de trabajo separa la exploracion inicial, la limpieza de tiempos parciales y cuotas, el calculo de agregaciones
+        con control de tamano de muestra y la generacion de graficas diagnosticas.
+    </p>
+    <div class="figura">
+        <img src="fig6_heatmap_correlaciones.png" alt="Matriz de correlacion">
+        <div class="pie-figura">Figura 0. Matriz de correlacion lineal entre cuotas, probabilidad implicita, posicion final y variables de ritmo.</div>
+    </div>
+
+    <h2>2. Hallazgo 1: Efectividad frente a Retorno Plano en Jinetes y Entrenadores</h2>
+    <div class="bloque-hallazgo">
+        <p><span class="etiqueta">Problema:</span> Suele asumirse que los jinetes o entrenadores con mayor tasa de victoria son tambien los mas rentables, sin considerar como el volumen de apuestas comprime las cuotas ni el tamano minimo de muestra necesario.</p>
+        <p><span class="etiqueta">Analisis:</span> Con al menos 100 entradas, el jinete con mayor retorno plano promedio es <strong>A Badel</strong> (1.368, win rate de 5.98% en 117 montas), mientras que el lider en tasa de victoria es <strong>J Moreira</strong> (24.67% en 1962 montas), cuyo retorno plano queda en 0.858 debido a cuotas mas bajas (5.07 promedio). En entrenadores, ninguno supera 1.0: <strong>C Fownes</strong> encabeza el retorno plano (0.941) y <strong>J Size</strong> lidera el win rate (15.32%, retorno de 0.880).</p>
+        <p><span class="etiqueta">Conclusion:</span> Una alta frecuencia de victoria no garantiza retorno plano superior a 1.0; la concentracion de apuestas sobre figuras consolidadas reduce el pago por victoria.</p>
+        <p><span class="etiqueta">Recomendacion:</span> Exigir un minimo de 100 entradas y evaluar siempre el retorno plano y la cuota promedio junto al win rate antes de seleccionar apuestas.</p>
+    </div>
+
+    <div class="galeria">
+        <div class="figura">
+            <img src="fig1_jinetes_retorno_efectividad.png" alt="Top 8 Jinetes">
+            <div class="pie-figura">Figura 1A. Top 8 jinetes (&gt;= 100 montas) ordenados por retorno plano promedio frente a su tasa de victoria.</div>
+        </div>
+        <div class="figura">
+            <img src="fig1b_cuadrante_jinetes.png" alt="Cuadrante Jinetes">
+            <div class="pie-figura">Figura 1B. Cuadrante efectividad (%) vs. retorno plano promedio en jinetes (&gt;= 100 entradas).</div>
+        </div>
+        <div class="figura">
+            <img src="fig2_entrenadores_retorno_efectividad.png" alt="Top 8 Entrenadores">
+            <div class="pie-figura">Figura 2. Top 8 entrenadores (&gt;= 100 entradas) por retorno plano promedio y tasa de victoria.</div>
+        </div>
+    </div>
+
+    <h3>Top 8 Jinetes (&gt;= 100 entradas)</h3>
+    <table class="dataframe tabla-datos">
+  <thead>
+    <tr style="text-align: right;">
+      <th>jockey</th>
+      <th>entradas</th>
+      <th>win_rate_pct</th>
+      <th>top3_rate_pct</th>
+      <th>cuota_promedio</th>
+      <th>retorno_plano_prom</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>A Badel</td>
+      <td>117</td>
+      <td>5.98</td>
+      <td>19.66</td>
+      <td>35.63</td>
+      <td>1.368</td>
+    </tr>
+    <tr>
+      <td>M F Poon</td>
+      <td>121</td>
+      <td>18.18</td>
+      <td>43.80</td>
+      <td>10.47</td>
+      <td>1.288</td>
+    </tr>
+    <tr>
+      <td>D Lane</td>
+      <td>182</td>
+      <td>4.40</td>
+      <td>13.74</td>
+      <td>48.11</td>
+      <td>1.280</td>
+    </tr>
+    <tr>
+      <td>H Bowman</td>
+      <td>103</td>
+      <td>12.62</td>
+      <td>38.83</td>
+      <td>20.49</td>
+      <td>1.273</td>
+    </tr>
+    <tr>
+      <td>S Clipperton</td>
+      <td>492</td>
+      <td>8.13</td>
+      <td>22.15</td>
+      <td>26.18</td>
+      <td>1.108</td>
+    </tr>
+    <tr>
+      <td>Z Purton</td>
+      <td>1614</td>
+      <td>17.47</td>
+      <td>41.14</td>
+      <td>9.26</td>
+      <td>0.935</td>
+    </tr>
+    <tr>
+      <td>N Rawiller</td>
+      <td>1080</td>
+      <td>8.61</td>
+      <td>28.80</td>
+      <td>24.66</td>
+      <td>0.913</td>
+    </tr>
+    <tr>
+      <td>S de Sousa</td>
+      <td>348</td>
+      <td>9.20</td>
+      <td>29.60</td>
+      <td>14.84</td>
+      <td>0.870</td>
+    </tr>
+  </tbody>
+</table>
+
+    <h3>Top 8 Entrenadores (&gt;= 100 entradas)</h3>
+    <table class="dataframe tabla-datos">
+  <thead>
+    <tr style="text-align: right;">
+      <th>trainer</th>
+      <th>entradas</th>
+      <th>win_rate_pct</th>
+      <th>top3_rate_pct</th>
+      <th>cuota_promedio</th>
+      <th>retorno_plano_prom</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>C Fownes</td>
+      <td>1665</td>
+      <td>9.55</td>
+      <td>24.08</td>
+      <td>28.08</td>
+      <td>0.941</td>
+    </tr>
+    <tr>
+      <td>C S Shum</td>
+      <td>1425</td>
+      <td>10.18</td>
+      <td>26.95</td>
+      <td>30.20</td>
+      <td>0.905</td>
+    </tr>
+    <tr>
+      <td>J Size</td>
+      <td>1475</td>
+      <td>15.32</td>
+      <td>38.10</td>
+      <td>14.65</td>
+      <td>0.880</td>
+    </tr>
+    <tr>
+      <td>W Y So</td>
+      <td>1406</td>
+      <td>8.68</td>
+      <td>22.62</td>
+      <td>32.50</td>
+      <td>0.879</td>
+    </tr>
+    <tr>
+      <td>A T Millard</td>
+      <td>1327</td>
+      <td>7.84</td>
+      <td>25.24</td>
+      <td>30.44</td>
+      <td>0.853</td>
+    </tr>
+    <tr>
+      <td>T P Yung</td>
+      <td>1228</td>
+      <td>7.08</td>
+      <td>24.02</td>
+      <td>30.62</td>
+      <td>0.811</td>
+    </tr>
+    <tr>
+      <td>Y S Tsui</td>
+      <td>1617</td>
+      <td>7.36</td>
+      <td>24.00</td>
+      <td>33.64</td>
+      <td>0.810</td>
+    </tr>
+    <tr>
+      <td>K W Lui</td>
+      <td>1100</td>
+      <td>8.73</td>
+      <td>24.55</td>
+      <td>31.06</td>
+      <td>0.803</td>
+    </tr>
+  </tbody>
+</table>
+
+    <h2>3. Hallazgo 2: Condicion de Pista, Dinamica de Remate y Trayectoria</h2>
+    <div class="bloque-hallazgo">
+        <p><span class="etiqueta">Problema:</span> El estado de la superficie modifica la traccion y el desgaste en carrera, por lo que comparar estilos de trayectoria sin controlar la condicion de pista y el conteo de registros (n) puede distorsionar las conclusiones.</p>
+        <p><span class="etiqueta">Analisis:</span> La pista con mayor volumen es <strong>GOOD</strong> (16,109 entradas, retorno plano de 0.748). En superficies firmes con muestra amplia (GOOD, GOOD TO FIRM, GOOD TO YIELDING) predomina el perfil consistente arriba, mientras que en pistas humedas o cediendo con muestra moderada (YIELDING, WET SLOW, WET FAST) destaca el caballo sigiloso con cierres mas fuertes. En contraste, categorias como SOFT o YIELDING TO SOFT tienen apenas 12 entradas totales y celdas con n = 0, 1 o 2.</p>
+        <p><span class="etiqueta">Conclusion:</span> La ventaja relativa entre correr en punta y rematar desde atras cambia segun el estado de la pista, aunque ninguna condicion alcanza por si sola un retorno plano promedio mayor a 1.0.</p>
+        <p><span class="etiqueta">Recomendacion:</span> Apoyarse en el cruce pista-trayectoria solo en condiciones con respaldo muestral suficiente y descartar generalizaciones en estados con conteos minimos.</p>
+    </div>
+
+    <div class="galeria">
+        <div class="figura">
+            <img src="fig3_pista_remate_retorno.png" alt="Pista y Remate">
+            <div class="pie-figura">Figura 3. Diferencial de ritmo (ultimo parcial menos primer parcial) y retorno plano por condicion de pista.</div>
+        </div>
+        <div class="figura">
+            <img src="fig4_heatmap_pista_trayectoria.png" alt="Heatmap Pista Trayectoria">
+            <div class="pie-figura">Figura 4. Tasa de victoria (%) y conteo de registros (n) por condicion de pista y tipo de trayectoria.</div>
+        </div>
+    </div>
+
+    <h3>Resumen por Condicion de Pista</h3>
+    <table class="dataframe tabla-datos">
+  <thead>
+    <tr style="text-align: right;">
+      <th>track_condition</th>
+      <th>entradas</th>
+      <th>win_rate_pct</th>
+      <th>top3_rate_pct</th>
+      <th>retorno_plano_prom</th>
+      <th>remate_vs_inicio_seg_prom</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>GOOD</td>
+      <td>16109</td>
+      <td>8.06</td>
+      <td>24.17</td>
+      <td>0.748</td>
+      <td>2.301</td>
+    </tr>
+    <tr>
+      <td>GOOD TO FIRM</td>
+      <td>10799</td>
+      <td>7.99</td>
+      <td>23.94</td>
+      <td>0.697</td>
+      <td>3.510</td>
+    </tr>
+    <tr>
+      <td>GOOD TO YIELDING</td>
+      <td>1540</td>
+      <td>8.18</td>
+      <td>24.55</td>
+      <td>0.813</td>
+      <td>3.092</td>
+    </tr>
+    <tr>
+      <td>YIELDING</td>
+      <td>354</td>
+      <td>8.19</td>
+      <td>23.73</td>
+      <td>0.818</td>
+      <td>3.546</td>
+    </tr>
+    <tr>
+      <td>WET SLOW</td>
+      <td>287</td>
+      <td>7.67</td>
+      <td>23.00</td>
+      <td>0.773</td>
+      <td>-0.290</td>
+    </tr>
+    <tr>
+      <td>FAST</td>
+      <td>236</td>
+      <td>8.05</td>
+      <td>24.15</td>
+      <td>0.764</td>
+      <td>0.588</td>
+    </tr>
+    <tr>
+      <td>WET FAST</td>
+      <td>170</td>
+      <td>8.24</td>
+      <td>24.71</td>
+      <td>0.692</td>
+      <td>-1.443</td>
+    </tr>
+    <tr>
+      <td>SOFT</td>
+      <td>12</td>
+      <td>8.33</td>
+      <td>25.00</td>
+      <td>0.258</td>
+      <td>-3.100</td>
+    </tr>
+    <tr>
+      <td>YIELDING TO SOFT</td>
+      <td>12</td>
+      <td>8.33</td>
+      <td>25.00</td>
+      <td>0.575</td>
+      <td>-2.840</td>
+    </tr>
+  </tbody>
+</table>
+
+    <h2>4. Hallazgo 3: Rangos de Cuota (win_odds) y Saturacion en Favoritos</h2>
+    <div class="bloque-hallazgo">
+        <p><span class="etiqueta">Problema:</span> En apuestas existe un dilema entre respaldar favoritos de alta probabilidad aparente pero cuotas bajas, o buscar cuotas largas de alto pago nominal pero muy baja frecuencia de acierto.</p>
+        <p><span class="etiqueta">Analisis:</span> Los favoritos (<strong><= 2.5 (Favorito)</strong>) lideran la tasa de victoria con <strong>40.24%</strong>, pero su retorno plano promedio es de <strong>0.807</strong> por la saturacion del mercado. El tramo con mejor retorno relativo es <strong>2.5 - 5.0</strong> (0.864 con 23.48% de win rate), mientras que las cuotas extremas <strong>50.0+ (Outsider)</strong> caen a 0.61% de victorias y 0.451 de retorno plano.</p>
+        <p><span class="etiqueta">Conclusion:</span> Ningun rango de cuota supera 1.0 de forma agregada: los favoritos ganan mas pero tienen cuotas comprimidas, y los outsiders extremos erosionan fuertemente el capital.</p>
+        <p><span class="etiqueta">Recomendacion:</span> Evitar apuestas sistematicas en cuotas extremas (50.0+) y no asumir valor automatico en favoritos (&lt;= 2.5); filtrar dentro de rangos intermedios combinando perfil de jinete y estado de pista.</p>
+    </div>
+
+    <div class="figura">
+        <img src="fig5_rangos_cuota_efectividad_retorno.png" alt="Rangos de cuota">
+        <div class="pie-figura">Figura 5. Tasa de victoria (%) y retorno plano promedio por rango de cuota frente al equilibrio (1.0).</div>
+    </div>
+
+    <h3>Desglose por Rango de Cuota</h3>
+    <table class="dataframe tabla-datos">
+  <thead>
+    <tr style="text-align: right;">
+      <th>rango_cuota</th>
+      <th>entradas</th>
+      <th>win_rate_pct</th>
+      <th>top3_rate_pct</th>
+      <th>cuota_promedio</th>
+      <th>retorno_plano_prom</th>
+      <th>ganancia_neta_prom</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>&lt;= 2.5 (Favorito)</td>
+      <td>763</td>
+      <td>40.24</td>
+      <td>74.05</td>
+      <td>2.07</td>
+      <td>0.807</td>
+      <td>-0.193</td>
+    </tr>
+    <tr>
+      <td>2.5 - 5.0</td>
+      <td>3300</td>
+      <td>23.48</td>
+      <td>53.88</td>
+      <td>3.81</td>
+      <td>0.864</td>
+      <td>-0.136</td>
+    </tr>
+    <tr>
+      <td>5.0 - 10.0</td>
+      <td>6760</td>
+      <td>11.04</td>
+      <td>35.95</td>
+      <td>7.77</td>
+      <td>0.810</td>
+      <td>-0.190</td>
+    </tr>
+    <tr>
+      <td>10.0 - 20.0</td>
+      <td>6430</td>
+      <td>5.35</td>
+      <td>21.34</td>
+      <td>14.81</td>
+      <td>0.785</td>
+      <td>-0.215</td>
+    </tr>
+    <tr>
+      <td>20.0 - 50.0</td>
+      <td>6003</td>
+      <td>2.72</td>
+      <td>11.83</td>
+      <td>32.28</td>
+      <td>0.803</td>
+      <td>-0.197</td>
+    </tr>
+    <tr>
+      <td>50.0+ (Outsider)</td>
+      <td>6263</td>
+      <td>0.61</td>
+      <td>4.09</td>
+      <td>85.79</td>
+      <td>0.451</td>
+      <td>-0.549</td>
+    </tr>
+  </tbody>
+</table>
+
+    <div class="cierre">
+        <strong>Conclusion General:</strong> Efectividad deportiva y rentabilidad financiera no son equivalentes. El mercado ajusta rapidamente las cuotas ante senales evidentes, por lo que el valor analitico surge de combinar control de muestra, relacion cuota-efectividad del jinete y adaptacion de trayectoria a la condicion de pista.
+    </div>
+</div>
+</body>
+</html>

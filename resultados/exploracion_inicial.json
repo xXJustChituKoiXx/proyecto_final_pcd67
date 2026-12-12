@@ -1,0 +1,102 @@
+{
+  "horse": {
+    "archivo": "race-result-horse.csv",
+    "filas": 30189,
+    "columnas": 19,
+    "duplicados_exactos": 0,
+    "tipos_dato": {
+      "finishing_position": "str",
+      "horse_number": "float64",
+      "horse_name": "str",
+      "horse_id": "str",
+      "jockey": "str",
+      "trainer": "str",
+      "actual_weight": "str",
+      "declared_horse_weight": "str",
+      "draw": "str",
+      "length_behind_winner": "str",
+      "running_position_1": "float64",
+      "running_position_2": "float64",
+      "running_position_3": "float64",
+      "running_position_4": "float64",
+      "finish_time": "str",
+      "win_odds": "str",
+      "running_position_5": "float64",
+      "running_position_6": "float64",
+      "race_id": "str"
+    },
+    "nulos": {
+      "finishing_position": 2,
+      "horse_number": 338,
+      "running_position_1": 615,
+      "running_position_2": 629,
+      "running_position_3": 647,
+      "running_position_4": 13571,
+      "running_position_5": 26425,
+      "running_position_6": 29640
+    },
+    "valores_no_numericos": {
+      "finishing_position": {
+        "total_no_numericos": 823,
+        "top_valores": {
+          "WV": 461,
+          "WV-A": 102,
+          "4 DH": 35,
+          "PU": 29,
+          "UR": 26
+        }
+      },
+      "win_odds": {
+        "total_no_numericos": 591,
+        "top_valores": {
+          "---": 591
+        }
+      },
+      "actual_weight": {
+        "total_no_numericos": 2,
+        "top_valores": {
+          "-": 2
+        }
+      },
+      "declared_horse_weight": {
+        "total_no_numericos": 103,
+        "top_valores": {
+          "-": 103
+        }
+      },
+      "draw": {
+        "total_no_numericos": 591,
+        "top_valores": {
+          "---": 591
+        }
+      }
+    }
+  },
+  "race": {
+    "archivo": "race-result-race.csv",
+    "filas": 2367,
+    "columnas": 12,
+    "duplicados_exactos": 0,
+    "tipos_dato": {
+      "src": "str",
+      "race_date": "str",
+      "race_course": "str",
+      "race_number": "int64",
+      "race_id": "str",
+      "race_class": "str",
+      "race_distance": "int64",
+      "track_condition": "str",
+      "race_name": "str",
+      "track": "str",
+      "sectional_time": "str",
+      "incident_report": "str"
+    },
+    "nulos": {},
+    "valores_no_numericos": {}
+  },
+  "cruce_race_id": {
+    "race_id_unicos_horse": 2367,
+    "race_id_unicos_race": 2367,
+    "coincidencias": 2367
+  }
+}
